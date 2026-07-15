@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   clean-failed-cancelled:
-    if: github.repository == 'Aethersailor/Custom_OpenClash_Rules'
+    if: github.repository == 'jy0530/Custom_OpenClash_Rules'
     runs-on: ubuntu-latest
     steps:
       - name: Delete all failed and cancelled workflow runs

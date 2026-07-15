@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   backup-wiki-root:
-    if: github.repository == 'Aethersailor/Custom_OpenClash_Rules'
+    if: github.repository == 'jy0530/Custom_OpenClash_Rules'
     runs-on: ubuntu-latest
 
     steps:

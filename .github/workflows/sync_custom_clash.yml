@@ -16,7 +16,7 @@ env:
 
 jobs:
   sync-and-modify:
-    if: github.repository == 'Aethersailor/Custom_OpenClash_Rules'
+    if: github.repository == 'jy0530/Custom_OpenClash_Rules'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -31,7 +31,7 @@ jobs:
       # Step 2: 克隆目标仓库
       - name: Clone Target Repo
         run: |
-          git clone --branch "${TARGET_REPO_BRANCH}" --single-branch https://github.com/Aethersailor/Custom_Clash_Rules.git target-repo
+          git clone --branch "${TARGET_REPO_BRANCH}" --single-branch https://github.com/jy0530/Custom_Clash_Rules.git target-repo
           cd target-repo
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -51,8 +51,8 @@ jobs:
 
           ;Custom_Clash_Rules
           ;全分组防 DNS 泄漏订阅转换模板
-          ;作者：https://github.com/Aethersailor
-          ;项目地址：https://github.com/Aethersailor/Custom_Clash_Rules
+          ;作者：https://github.com/jy0530
+          ;项目地址：https://github.com/jy0530/Custom_Clash_Rules
           ;该订阅模板为 Custom_OpenClash_Rules 项目的衍生项目
           ;基于 ACL4SSR 模板魔改而来，感谢原作者！
           EOF
@@ -78,7 +78,7 @@ jobs:
           git add cfg/Custom_Clash.ini
           if ! git diff --cached --quiet; then
             git commit -m "Update Custom_Clash.ini based on upstream"
-            git push "https://${TARGET_REPO_TOKEN}@github.com/Aethersailor/Custom_Clash_Rules.git" "HEAD:${TARGET_REPO_BRANCH}"
+            git push "https://${TARGET_REPO_TOKEN}@github.com/jy0530/Custom_Clash_Rules.git" "HEAD:${TARGET_REPO_BRANCH}"
           else
             echo "No changes to commit."
           fi

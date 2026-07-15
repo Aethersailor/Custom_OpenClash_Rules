@@ -1,6 +1,6 @@
 # NAME: Encrypted_DNS
-# AUTHOR: Aethersailor
-# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
+# AUTHOR: jy0530
+# REPO: https://github.com/jy0530/Custom_OpenClash_Rules
 # 加密 DNS 规则
 
 IP-CIDR,101.102.103.104/32,no-resolve

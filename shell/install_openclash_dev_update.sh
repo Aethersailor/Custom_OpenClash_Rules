@@ -1,7 +1,7 @@
 #!/bin/sh
 # ================================================================
 # Custom_OpenClash_Rules 自动安装脚本
-# 项目地址: https://github.com/Aethersailor/Custom_OpenClash_Rules
+# 项目地址: https://github.com/jy0530/Custom_OpenClash_Rules
 # 功能: 自动安装/更新 OpenClash Dev 版本及全套配置
 # ================================================================
 
@@ -90,7 +90,7 @@ logo() {
     printf '%b\n' "${C}################################################################${N}"
     printf '%b\n' "${C}#                                                              #${N}"
     printf '%b\n' "${C}#              Custom_OpenClash_Rules Auto Installer           #${N}"
-    printf '%b\n' "${C}#     https://github.com/Aethersailor/Custom_OpenClash_Rules   #${N}"
+    printf '%b\n' "${C}#     https://github.com/jy0530/Custom_OpenClash_Rules   #${N}"
     printf '%b\n' "${C}#                                                              #${N}"
     printf '%b\n' "${C}################################################################${N}"
     printf '%b\n\n' "${W}* OpenClash Dev 在线全自动化安装与更新脚本${N}"

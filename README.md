@@ -11,15 +11,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki">📖 Configuration Wiki (Chinese)</a>
+  <a href="https://github.com/jy0530/Custom_OpenClash_Rules/wiki">📖 Configuration Wiki (Chinese)</a>
   &nbsp;•&nbsp;
-  <a href="https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/Custom_Clash.ini">🧩 Subscription Conversion Template</a>
+  <a href="https://raw.githubusercontent.com/jy0530/Custom_OpenClash_Rules/main/cfg/Custom_Clash.ini">🧩 Subscription Conversion Template</a>
 </p>
 
 <p align="center">
- <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/Aethersailor/Custom_OpenClash_Rules?style=flat">
- <img alt="GitHub contributors" src="https://img.shields.io/github/contributors-anon/Aethersailor/Custom_OpenClash_Rules?style=flat">
- <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/t/Aethersailor/Custom_OpenClash_Rules?style=flat">
+ <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/jy0530/Custom_OpenClash_Rules?style=flat">
+ <img alt="GitHub contributors" src="https://img.shields.io/github/contributors-anon/jy0530/Custom_OpenClash_Rules?style=flat">
+ <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/t/jy0530/Custom_OpenClash_Rules?style=flat">
  <img alt="OpenClash" src="https://img.shields.io/badge/OpenClash-integrated-brightgreen?style=flat">
  <img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fapi.asailor.org%2Fversion&up_message=online&down_message=offline&style=flat&label=backend">
 </p>
@@ -59,7 +59,7 @@ This project demonstrates how to configure OpenClash for more stable and maintai
 
 > 🧩 **Say goodbye to tedious hand-written configurations and stacks of nested plugins. The guide is designed to be easy to follow even for complete beginners.**
 
-By following the configuration guide in this project's [Wiki (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki) and using the project's [subscription conversion template](https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/Custom_Clash.ini), you can configure OpenClash in just a few minutes. Without stacking it with other tools, OpenClash alone can provide more robust DNS policies and traffic routing while remaining fully compatible with IPv6. The project previously provided a Dnsmasq-based ad-blocking example, but that feature is currently disabled; see the notice below for details.
+By following the configuration guide in this project's [Wiki (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki) and using the project's [subscription conversion template](https://raw.githubusercontent.com/jy0530/Custom_OpenClash_Rules/main/cfg/Custom_Clash.ini), you can configure OpenClash in just a few minutes. Without stacking it with other tools, OpenClash alone can provide more robust DNS policies and traffic routing while remaining fully compatible with IPv6. The project previously provided a Dnsmasq-based ad-blocking example, but that feature is currently disabled; see the notice below for details.
 
 The project also provides configuration examples based on OpenClash's remote override feature.
 
@@ -102,7 +102,7 @@ Stars ⭐ are welcome!
 
 This project's configuration templates were refined with reference to rule templates such as [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master). Traffic-routing data is based on GeoSite.
 
-**Configure OpenClash by following the guide in this project's [Wiki (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki) and using the project's subscription conversion templates. You will gain the following features for a more elegant OpenClash experience:**
+**Configure OpenClash by following the guide in this project's [Wiki (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki) and using the project's subscription conversion templates. You will gain the following features for a more elegant OpenClash experience:**
 
 - 🚀 **Optimized DNS settings that minimize the impact on direct connections**
   > Domains and IP addresses in the selected region (CN in this example) are resolved through the ISP's DNS servers, bypass the OpenClash core, and return their real IP addresses, minimizing OpenClash's impact on direct access.
@@ -147,7 +147,7 @@ This project's configuration templates were refined with reference to rule templ
 > - This project's configuration guide uses OpenClash's `Fake-IP` mode and does not apply to Redir-Host mode.
 > - The intended behavior depends on OpenClash's “Bypass Mainland China” feature.
 
-Configure OpenClash by following the relevant section of the project Wiki: [OpenClash Configuration Guide (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-设置方案)
+Configure OpenClash by following the relevant section of the project Wiki: [OpenClash Configuration Guide (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki/OpenClash-设置方案)
 
 The guide includes instructions for using this project's subscription conversion templates. Select the rule template you need as described.
 
@@ -169,7 +169,7 @@ If you need remote override configuration files, refer to [Giveupmoon/OpenClash_
 > [!NOTE]
 > This project was created for the maintainer's own use, and personal time is limited. Updates are therefore made when time permits, and customized modification services are not provided.
 
-For implementation details concerning customization, refer to the corresponding Wiki section: [Customization Requests (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E#%E5%85%B3%E4%BA%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E9%9C%80%E6%B1%82)
+For implementation details concerning customization, refer to the corresponding Wiki section: [Customization Requests (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki/%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E#%E5%85%B3%E4%BA%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E9%9C%80%E6%B1%82)
 
 ### 🈸 Adding Less Common Direct-Access Domains
 
@@ -193,7 +193,7 @@ You may also visit [COCR RULE BOT](https://telegram.me/asailor_rulebot) and add 
 
 ~~This project uses OpenClash's “Developer Options” feature to implement ad filtering without relying on third-party plugins.~~
 
-~~For configuration details, see the Wiki guide: [Ad-Blocking Configuration Guide (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E6%97%A0%E6%8F%92%E4%BB%B6%E5%B9%BF%E5%91%8A%E6%8B%A6%E6%88%AA%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)~~
+~~For configuration details, see the Wiki guide: [Ad-Blocking Configuration Guide (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki/%E6%97%A0%E6%8F%92%E4%BB%B6%E5%B9%BF%E5%91%8A%E6%8B%A6%E6%88%AA%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)~~
 
 ~~The guide provides examples for both Dnsmasq-format and hosts-format configurations. You may copy them directly or use any other ad-filtering rules that meet the relevant format requirements.~~
 
@@ -205,13 +205,13 @@ You may also visit [COCR RULE BOT](https://telegram.me/asailor_rulebot) and add 
 
 By configuring IPv6 in OpenWrt and OpenClash correctly, you can achieve better compatibility between IPv6 and OpenClash when OpenWrt is used as the main router, while supporting traffic routing and connectivity tests in IPv6 environments.
 
-See this project's Wiki for the OpenWrt IPv6 configuration guide: [OpenWrt IPv6 Configuration Guide (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenWrt-IPv6-设置方案)
+See this project's Wiki for the OpenWrt IPv6 configuration guide: [OpenWrt IPv6 Configuration Guide (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki/OpenWrt-IPv6-设置方案)
 
 ---
 
 ### ❓ No Internet Access? Incorrect Traffic Routing? Some Websites Do Not Open? OpenClash Does Not Start?
 
-If you encounter a problem, refer to the [Troubleshooting section of the Wiki (Chinese)](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4), which provides solutions to common issues.
+If you encounter a problem, refer to the [Troubleshooting section of the Wiki (Chinese)](https://github.com/jy0530/Custom_OpenClash_Rules/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4), which provides solutions to common issues.
 
 > [!TIP]
 > 🛠️ This project's configuration guide has been validated by many users and generally has no structural issues. To avoid wasting time, we recommend looking elsewhere first when diagnosing problems. Issues affecting particular applications or services may involve many factors and are not necessarily related to the templates themselves.
@@ -226,8 +226,8 @@ This repository discusses only OpenWrt/OpenClash environments. For other clients
 
 ## 🤝 Contributors
 
-<a href="https://github.com/Aethersailor/Custom_OpenClash_Rules/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Aethersailor/Custom_OpenClash_Rules&anon=1&max=100" alt="Contributors" />
+<a href="https://github.com/jy0530/Custom_OpenClash_Rules/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=jy0530/Custom_OpenClash_Rules&anon=1&max=100" alt="Contributors" />
 </a>
 
 ---
@@ -271,7 +271,7 @@ Listed in no particular order.
 - [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters)
 - [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)
 - [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)
-- [Aethersailor/adblockfilters-modified](https://github.com/Aethersailor/adblockfilters-modified)
+- [jy0530/adblockfilters-modified](https://github.com/jy0530/adblockfilters-modified)
 
 ### ⚡ Acceleration Rules
 
@@ -279,12 +279,12 @@ Listed in no particular order.
 
 ### 🔄 Subscription Conversion Backends
 
-- [Aethersailor/SubConverter-Extended](https://github.com/Aethersailor/SubConverter-Extended)
-- [Aethersailor/subconverter](https://github.com/Aethersailor/subconverter)
+- [jy0530/SubConverter-Extended](https://github.com/jy0530/SubConverter-Extended)
+- [jy0530/subconverter](https://github.com/jy0530/subconverter)
 
 ### 🧰 Tools
 
-- [Aethersailor/Rule-Bot](https://github.com/Aethersailor/Rule-Bot)
+- [jy0530/Rule-Bot](https://github.com/jy0530/Rule-Bot)
 - [oooldtoy/SSTAP_ip_crawl_tool](https://github.com/oooldtoy/SSTAP_ip_crawl_tool)
 
 ### 🔖 Other
@@ -303,11 +303,11 @@ Listed in no particular order.
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/?type=date&repos=Aethersailor%2FCustom_OpenClash_Rules">
+<a href="https://www.star-history.com/?type=date&repos=jy0530%2FCustom_OpenClash_Rules">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Aethersailor/Custom_OpenClash_Rules&type=date&theme=dark&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Aethersailor/Custom_OpenClash_Rules&type=date&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Aethersailor/Custom_OpenClash_Rules&type=date&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jy0530/Custom_OpenClash_Rules&type=date&theme=dark&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jy0530/Custom_OpenClash_Rules&type=date&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jy0530/Custom_OpenClash_Rules&type=date&legend=top-left&sealed_token=KgyG45jTJUPgFZV5k7dmTUTfLIaXaAF26vhZeTaPSFKCmZPtkd_hgbiZfQW8vpJOPWaaWn6VIJ3OJ0ILrsaYU4MyTPP7dilAo2uO6_Bylsyc4h25_Mc9og" />
  </picture>
 </a>
 

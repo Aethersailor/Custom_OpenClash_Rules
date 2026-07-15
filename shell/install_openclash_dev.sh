@@ -1,7 +1,7 @@
 #!/bin/sh
 # ================================================================
 # Custom_OpenClash_Rules OpenClash Dev 更新脚本
-# 项目地址: https://github.com/Aethersailor/Custom_OpenClash_Rules
+# 项目地址: https://github.com/jy0530/Custom_OpenClash_Rules
 # 功能: 检查依赖后安装/更新 OpenClash Dev 插件包及内核，并验证服务启动
 # ================================================================
 
@@ -80,7 +80,7 @@ logo() {
     printf '%b\n' "${C}################################################################${N}"
     printf '%b\n' "${C}#                                                              #${N}"
     printf '%b\n' "${C}#              Custom_OpenClash_Rules Auto Installer           #${N}"
-    printf '%b\n' "${C}#     https://github.com/Aethersailor/Custom_OpenClash_Rules   #${N}"
+    printf '%b\n' "${C}#     https://github.com/jy0530/Custom_OpenClash_Rules   #${N}"
     printf '%b\n' "${C}#                                                              #${N}"
     printf '%b\n' "${C}################################################################${N}"
     printf '%b\n\n' "${W}* OpenClash Dev 插件与内核更新脚本${N}"

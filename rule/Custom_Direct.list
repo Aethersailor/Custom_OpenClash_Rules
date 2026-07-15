@@ -1,6 +1,6 @@
 # NAME: Custom_Direct
-# AUTHOR: Aethersailor
-# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
+# AUTHOR: jy0530
+# REPO: https://github.com/jy0530/Custom_OpenClash_Rules
 # 强制直连域名列表，来自个人收集
 # 此规则文件中的域名会定期 PR 至 Geosite 数据库，并删除已被 Geosite 收录的域名，因此请在支持 Geosite 的软件（如 OpenClash）中使用。
 
@@ -257,7 +257,7 @@ DOMAIN-SUFFIX,sapphiretech.com
 DOMAIN-SUFFIX,dnshe.com
 # add by Telegram user:  / Date: 2026-03-10 00:12:14
 DOMAIN-SUFFIX,xfltd.org
-# add by Telegram user: Aethersailor / Date: 2026-03-05 10:48:07
+# add by Telegram user: jy0530 / Date: 2026-03-05 10:48:07
 DOMAIN-SUFFIX,00333118.com
 # 官方云任务平台 / add by Telegram user: More / Date: 2026-02-12 23:29:49
 DOMAIN-SUFFIX,onetools.top
@@ -289,11 +289,11 @@ DOMAIN-SUFFIX,kcbd.top
 DOMAIN-SUFFIX,bunny.net
 # bark默认服务器的域名 / add by Telegram user: Shu / Date: 2025-11-15 18:41:59
 DOMAIN-SUFFIX,day.app
-# add by Telegram user: Aethersailor / Date: 2025-12-05 14:30:18
+# add by Telegram user: jy0530 / Date: 2025-12-05 14:30:18
 DOMAIN-SUFFIX,xkkapk.com
 # add by Telegram user: y / Date: 2025-10-18 22:22:04
 DOMAIN-SUFFIX,tozi-cn.top
-# x86Pi / add by Telegram user: Aethersailor / Date: 2025-09-08 12:03:12
+# x86Pi / add by Telegram user: jy0530 / Date: 2025-09-08 12:03:12
 DOMAIN-SUFFIX,x86pi.com
 # 精准定位 / add by Telegram user: 真怪誕呀 / Date: 2025-08-01 01:47:12
 DOMAIN-SUFFIX,webs.vc
@@ -303,7 +303,7 @@ DOMAIN-SUFFIX,idsduf.com
 DOMAIN-SUFFIX,ok321.top
 # add by Telegram user: r / Date: 2025-08-14 00:22:00
 DOMAIN-SUFFIX,xn--4kq62z5rby2qupq9ub.top
-# add by Telegram user: Aethersailor / Date: 2025-07-27 02:03:58
+# add by Telegram user: jy0530 / Date: 2025-07-27 02:03:58
 DOMAIN-SUFFIX,afuns.me
 # sanligu home lab / add by Telegram user: sanligu / Date: 2025-07-29 15:50:35
 DOMAIN-SUFFIX,sanligu.top
@@ -348,15 +348,15 @@ DOMAIN-SUFFIX,51kandianshi.com
 DOMAIN-SUFFIX,wlups.com
 # 广告 / add by Telegram user: morty / Date: 2026-07-12 22:34:03
 DOMAIN-SUFFIX,anythinktech.com
-# add by Telegram user: Aethersailor / Date: 2026-07-12 16:52:44
+# add by Telegram user: jy0530 / Date: 2026-07-12 16:52:44
 DOMAIN-SUFFIX,ymzec.com
-# add by Telegram user: Aethersailor / Date: 2026-07-12 14:57:19
+# add by Telegram user: jy0530 / Date: 2026-07-12 14:57:19
 DOMAIN-SUFFIX,hfhs8x.info
 # 个人使用 / add by Telegram user: super / Date: 2026-07-12 12:20:15
 DOMAIN-SUFFIX,noyer.eu.org
 # 个人使用 / add by Telegram user: super / Date: 2026-07-12 12:19:36
 DOMAIN-SUFFIX,wera.eu.org
-# add by Telegram user: Aethersailor / Date: 2026-07-12 00:06:24
+# add by Telegram user: jy0530 / Date: 2026-07-12 00:06:24
 DOMAIN-SUFFIX,ibnjl.shop
 # 钱江智行 / add by Telegram user: Norma / Date: 2026-07-11 04:05:54
 DOMAIN-SUFFIX,qjmotorlink.com
@@ -395,7 +395,7 @@ DOMAIN-SUFFIX,kaijiacloud.com
 
 # 以下域名已被 GeoSite 上游项目收录
 
-# force add by Admin: Aethersailor / Date: 2026-06-01 00:27:14
+# force add by Admin: jy0530 / Date: 2026-06-01 00:27:14
 DOMAIN-SUFFIX,ugnas.cloud
 # 中转api / add by Telegram user: 美 / Date: 2026-06-12 08:03:48
 DOMAIN-SUFFIX,kldai.vip
@@ -437,7 +437,7 @@ DOMAIN-SUFFIX,openappfilter.com
 DOMAIN-SUFFIX,ap-leasing.com
 # 速方云文件中转 / add by Telegram user: 花火 / Date: 2026-05-07 21:17:50
 DOMAIN-SUFFIX,suu-fun.com
-# add by Telegram user: Aethersailor / Date: 2026-05-07 12:27:21
+# add by Telegram user: jy0530 / Date: 2026-05-07 12:27:21
 DOMAIN-SUFFIX,myrny.xin
 # 凯奇网络卡盟 / add by Telegram user: Norma / Date: 2026-05-06 16:08:33
 DOMAIN-SUFFIX,xyys.com
@@ -475,7 +475,7 @@ DOMAIN-SUFFIX,4kgj.com
 DOMAIN-SUFFIX,tajiduo.com
 # 光鸭网盘 / add by Telegram user: XI / Date: 2026-04-19 01:55:14
 DOMAIN-SUFFIX,guangyapan.com
-# add by Telegram user: Aethersailor / Date: 2026-04-17 11:53:23
+# add by Telegram user: jy0530 / Date: 2026-04-17 11:53:23
 DOMAIN-SUFFIX,acepanel.net
 # emby服务器 / add by Telegram user: 𝓚𝓮𝓵𝓿𝓲𝓷𝓟 / Date: 2026-04-17 10:47:10
 DOMAIN-SUFFIX,miraiemby.com
@@ -491,9 +491,9 @@ DOMAIN-SUFFIX,lightmake.site
 DOMAIN-SUFFIX,cone-x.com
 # 南京市江宁水务集团小程序 / add by Telegram user: 法兰西 / Date: 2026-04-12 19:47:44
 DOMAIN-SUFFIX,jiangningwater.com
-# add by Telegram user: Aethersailor / Date: 2026-04-12 15:43:11
+# add by Telegram user: jy0530 / Date: 2026-04-12 15:43:11
 DOMAIN-SUFFIX,tongkask.com
-# add by Telegram user: Aethersailor / Date: 2026-04-12 15:40:00
+# add by Telegram user: jy0530 / Date: 2026-04-12 15:40:00
 DOMAIN-SUFFIX,rxcrs.com
 # 海氏烘焙 / add by Telegram user: yz / Date: 2026-04-11 19:17:24
 DOMAIN-SUFFIX,shanghongbei.com
@@ -509,7 +509,7 @@ DOMAIN-SUFFIX,bjssjsyy.com
 DOMAIN-SUFFIX,batchat.com
 # 甜啦啦微信小程序 / add by Telegram user: o.O? / Date: 2026-04-07 13:10:09
 DOMAIN-SUFFIX,tianlala.com
-# add by Telegram user: Aethersailor / Date: 2026-04-06 12:25:08
+# add by Telegram user: jy0530 / Date: 2026-04-06 12:25:08
 DOMAIN-SUFFIX,97973399.com
 # 视频 / add by Telegram user: Man / Date: 2026-03-31 23:25:12
 DOMAIN-SUFFIX,66990000.xyz
@@ -613,13 +613,13 @@ DOMAIN-SUFFIX,fzshouji.com
 DOMAIN-SUFFIX,tdrgame.top
 # 云端笔记 / add by Telegram user: y / Date: 2026-02-09 19:31:06
 DOMAIN-SUFFIX,piedaochuan.top
-# add by Telegram user: Aethersailor / Date: 2026-02-07 13:37:00
+# add by Telegram user: jy0530 / Date: 2026-02-07 13:37:00
 DOMAIN-SUFFIX,xingaochengtai.com
 # 敲敲云 / add by Telegram user: Mairs / Date: 2026-02-07 11:05:23
 DOMAIN-SUFFIX,qiaoqiaoyun.com
 # 在线LaTeX公式编辑器 / add by Telegram user: 真怪誕呀 / Date: 2026-02-07 01:01:20
 DOMAIN-SUFFIX,latexlive.com
-# add by Telegram user: Aethersailor / Date: 2026-02-04 16:59:37
+# add by Telegram user: jy0530 / Date: 2026-02-04 16:59:37
 DOMAIN-SUFFIX,giomeru.com
 # 港话通 / add by Telegram user: 真怪誕呀 / Date: 2026-02-03 19:00:10
 DOMAIN-SUFFIX,hkchat.app
@@ -629,11 +629,11 @@ DOMAIN-SUFFIX,aidream.website
 DOMAIN-SUFFIX,guaitao.cc
 # 听书网站 / add by Telegram user: 哈Lay / Date: 2026-02-01 22:51:50
 DOMAIN-SUFFIX,365ting.com
-# add by Telegram user: Aethersailor / Date: 2026-02-01 21:20:36
+# add by Telegram user: jy0530 / Date: 2026-02-01 21:20:36
 DOMAIN-SUFFIX,0044696.com
-# add by Telegram user: Aethersailor / Date: 2026-02-01 19:16:40
+# add by Telegram user: jy0530 / Date: 2026-02-01 19:16:40
 DOMAIN-SUFFIX,pkghund.com
-# add by Telegram user: Aethersailor / Date: 2026-02-01 15:40:42
+# add by Telegram user: jy0530 / Date: 2026-02-01 15:40:42
 DOMAIN-SUFFIX,htkgsx.com
 # add by Telegram user: X_X233 / Date: 2026-02-01 15:36:09
 DOMAIN-SUFFIX,hangnakeji.com
@@ -663,7 +663,7 @@ DOMAIN-SUFFIX,aisnogames.com
 DOMAIN-SUFFIX,harbourmooc.com
 # add by Telegram user: r / Date: 2026-01-23 16:13:33
 DOMAIN-SUFFIX,zqin758.xyz
-# https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/355
+# https://github.com/jy0530/Custom_OpenClash_Rules/issues/355
 DOMAIN-SUFFIX,nanshe-tech.com
 # add by Telegram user: Mairs / Date: 2026-01-22 17:59:20
 DOMAIN-SUFFIX,tcp.mk
@@ -769,7 +769,7 @@ DOMAIN-SUFFIX,wildfirechat.net
 DOMAIN-SUFFIX,xgzb.top
 # DaoCloud 镜像 / add by Telegram user: 真怪誕呀 / Date: 2026-04-04 17:30:11
 DOMAIN-SUFFIX,daocloud.vip
-# add by Telegram user: Aethersailor / Date: 2026-04-08 21:30:53
+# add by Telegram user: jy0530 / Date: 2026-04-08 21:30:53
 DOMAIN-SUFFIX,soulteary.com
 # 学校官网 / add by Telegram user: More / Date: 2026-02-14 23:15:33
 DOMAIN-SUFFIX,jzagile.com
@@ -787,9 +787,9 @@ DOMAIN-SUFFIX,zmis.me
 DOMAIN-SUFFIX,gpetrip.com
 # 公务网 / add by Telegram user: 哈Lay / Date: 2026-01-06 17:36:23
 DOMAIN-SUFFIX,gpgwx.com
-# add by Telegram user: Aethersailor / Date: 2026-01-05 11:18:51
+# add by Telegram user: jy0530 / Date: 2026-01-05 11:18:51
 DOMAIN-SUFFIX,scnyw.com
-# add by Telegram user: Aethersailor / Date: 2026-01-05 10:59:31
+# add by Telegram user: jy0530 / Date: 2026-01-05 10:59:31
 DOMAIN-SUFFIX,cgicop.com
 # add by Telegram user: IllIllIlIl / Date: 2026-01-05 09:31:45
 DOMAIN-SUFFIX,ts3.ink
@@ -801,7 +801,7 @@ DOMAIN-SUFFIX,xiaoxia.vip
 DOMAIN-SUFFIX,cocav.com
 # 酷友社 / add by Telegram user: zero / Date: 2026-01-03 12:27:09
 DOMAIN-SUFFIX,d4ctech.com
-# add by Telegram user: Aethersailor / Date: 2026-01-02 16:29:48
+# add by Telegram user: jy0530 / Date: 2026-01-02 16:29:48
 DOMAIN-SUFFIX,shanghai-parking.com
 # 影视站 / add by Telegram user: 哈Lay / Date: 2026-01-02 15:26:38
 DOMAIN-SUFFIX,aidien.fun
@@ -819,11 +819,11 @@ DOMAIN-SUFFIX,aqtwwx.net
 DOMAIN-SUFFIX,acggit.com
 # 国内某设计类网站 / add by Telegram user: 2. / Date: 2025-12-28 00:26:19
 DOMAIN-SUFFIX,aigodlike.com
-# add by Telegram user: Aethersailor / Date: 2025-12-22 11:49:20
+# add by Telegram user: jy0530 / Date: 2025-12-22 11:49:20
 DOMAIN-SUFFIX,hhtvc.com
-# add by Telegram user: Aethersailor / Date: 2025-12-22 11:37:14
+# add by Telegram user: jy0530 / Date: 2025-12-22 11:37:14
 DOMAIN-SUFFIX,dfhog.com
-# add by Telegram user: Aethersailor / Date: 2025-12-22 01:34:51
+# add by Telegram user: jy0530 / Date: 2025-12-22 01:34:51
 DOMAIN-SUFFIX,morefuntengyun.com
 # 资源网站 / add by Telegram user: 哈Lay / Date: 2025-12-21 23:07:01
 DOMAIN-SUFFIX,51tbox.com
@@ -837,7 +837,7 @@ DOMAIN-SUFFIX,jiliuwang.net
 DOMAIN-SUFFIX,ximogo.com
 # 安卓车机app应用市场 / add by Telegram user: 哈Lay / Date: 2025-12-18 21:59:15
 DOMAIN-SUFFIX,eagsen.com
-# add by Telegram user: Aethersailor / Date: 2025-12-18 10:33:27
+# add by Telegram user: jy0530 / Date: 2025-12-18 10:33:27
 DOMAIN-SUFFIX,ycjintou.com
 # add by Telegram user: 𝓚𝓮𝓵𝓿𝓲𝓷𝓟 / Date: 2025-12-17 21:15:29
 DOMAIN-SUFFIX,weshape3d.com
@@ -851,13 +851,13 @@ DOMAIN-SUFFIX,aaawz.cc
 DOMAIN-SUFFIX,mifon.com
 # 深圳第一健康机构网站 / add by Telegram user: Animi / Date: 2025-12-13 00:42:45
 DOMAIN-SUFFIX,thmnet.com
-# add by Telegram user: Aethersailor / Date: 2025-12-08 14:59:40
+# add by Telegram user: jy0530 / Date: 2025-12-08 14:59:40
 DOMAIN-SUFFIX,zhituwujie.com
 # 百度网盘解析 / add by Telegram user: x / Date: 2025-12-07 18:19:35
 DOMAIN-SUFFIX,wpurl.cc
 # 锐捷网络 / add by Telegram user: ai / Date: 2025-12-03 20:30:34
 DOMAIN-SUFFIX,ruijie.com
-# add by Telegram user: Aethersailor / Date: 2025-12-03 18:35:00
+# add by Telegram user: jy0530 / Date: 2025-12-03 18:35:00
 DOMAIN-SUFFIX,3gxk.net
 # add by Telegram user: Jack / Date: 2025-12-01 23:43:46
 DOMAIN-SUFFIX,uascent-iot.com
@@ -867,7 +867,7 @@ DOMAIN-SUFFIX,jingheiot.com
 DOMAIN-SUFFIX,drvceo.com
 # add by Telegram user: Waldo / Date: 2025-11-26 09:36:29
 DOMAIN-SUFFIX,zsytit.com
-# add by Telegram user: Aethersailor / Date: 2025-11-24 00:04:50
+# add by Telegram user: jy0530 / Date: 2025-11-24 00:04:50
 DOMAIN-SUFFIX,jh96095.com
 # 学习报名网站 / add by Telegram user: 阿 / Date: 2025-11-23 11:00:14
 DOMAIN-SUFFIX,hzqsn.com
@@ -877,7 +877,7 @@ DOMAIN-SUFFIX,twinkstar.com
 DOMAIN-SUFFIX,laogongju.com
 # 电费计算器-在线工具 / add by Telegram user: 哆啦A梦 / Date: 2025-11-21 11:05:50
 DOMAIN-SUFFIX,itptg.com
-# add by Telegram user: Aethersailor / Date: 2025-11-19 13:19:54
+# add by Telegram user: jy0530 / Date: 2025-11-19 13:19:54
 DOMAIN-SUFFIX,xzzhtc.com
 # 在线 ip 工具 / add by Telegram user: 哆啦A梦 / Date: 2025-11-19 11:28:46
 DOMAIN-SUFFIX,antping.com
@@ -887,9 +887,9 @@ DOMAIN-SUFFIX,hdbz.net
 DOMAIN-SUFFIX,fuziche.com
 # 极客网站 / add by Telegram user: cook / Date: 2025-11-18 19:31:59
 DOMAIN-SUFFIX,ham.xin
-# add by Telegram user: Aethersailor / Date: 2025-11-16 18:39:46
+# add by Telegram user: jy0530 / Date: 2025-11-16 18:39:46
 DOMAIN-SUFFIX,tulipsport.com
-# add by Telegram user: Aethersailor / Date: 2025-11-16 18:28:47
+# add by Telegram user: jy0530 / Date: 2025-11-16 18:28:47
 DOMAIN-SUFFIX,3d-apollo.com
 # add by Telegram user: lu / Date: 2025-11-15 20:39:15
 DOMAIN-SUFFIX,ztytech.com
@@ -907,7 +907,7 @@ DOMAIN-SUFFIX,opentrust.net
 DOMAIN-SUFFIX,aichangbaishan.com
 # add by Telegram user: young / Date: 2025-11-12 18:25:51
 DOMAIN-SUFFIX,xxir.com
-# add by Telegram user: Aethersailor / Date: 2025-11-12 09:09:28
+# add by Telegram user: jy0530 / Date: 2025-11-12 09:09:28
 DOMAIN-SUFFIX,pwithe.com
 # 咖啡自由咖啡机 / add by Telegram user: chrysaly / Date: 2025-11-10 17:53:04
 DOMAIN-SUFFIX,coffee-iot.com
@@ -927,7 +927,7 @@ DOMAIN-SUFFIX,dskj-ops.com
 DOMAIN-SUFFIX,jfjt.cc
 # add by Telegram user: 尼古拉斯 / Date: 2025-11-02 10:53:57
 DOMAIN-SUFFIX,atticus.vip
-# add by Telegram user: Aethersailor / Date: 2025-10-19 12:38:07
+# add by Telegram user: jy0530 / Date: 2025-10-19 12:38:07
 DOMAIN-SUFFIX,gootho.com
 # 小熊猫c＋＋ IDE / add by Telegram user: y / Date: 2025-10-31 22:16:45
 DOMAIN-SUFFIX,royqh.net
@@ -963,19 +963,19 @@ DOMAIN-SUFFIX,zhi10.com
 DOMAIN-SUFFIX,hzlawyer.net
 # add by Telegram user: lei / Date: 2025-10-21 23:06:22
 DOMAIN-SUFFIX,xinghaiwaimai.com
-# add by Telegram user: Aethersailor / Date: 2025-10-20 19:15:45
+# add by Telegram user: jy0530 / Date: 2025-10-20 19:15:45
 DOMAIN-SUFFIX,86656.net
 # 鸿蒙出境易
 DOMAIN-SUFFIX,chujingapp.com
 # add by Telegram user: Coco / Date: 2025-07-23 22:58:43
 DOMAIN-SUFFIX,xdqtech.com
-# add by Telegram user: Aethersailor / Date: 2025-07-23 16:31:37
+# add by Telegram user: jy0530 / Date: 2025-07-23 16:31:37
 DOMAIN-SUFFIX,chaz.fun
 # 情侣软件suki / add by Telegram user: e / Date: 2025-08-03 21:01:20
 DOMAIN-SUFFIX,codeloop.top
-# add by Telegram user: Aethersailor / Date: 2025-07-30 18:11:46
+# add by Telegram user: jy0530 / Date: 2025-07-30 18:11:46
 DOMAIN-SUFFIX,warmheart.top
-# add by Telegram user: Aethersailor / Date: 2025-07-23 00:20:38
+# add by Telegram user: jy0530 / Date: 2025-07-23 00:20:38
 DOMAIN-SUFFIX,jxpp.com
 # 三国杀打小抄官网 / add by Telegram user: 真怪誕呀 / Date: 2025-07-29 14:03:56
 DOMAIN-SUFFIX,goka.top
@@ -1011,7 +1011,7 @@ DOMAIN-SUFFIX,aloys233.top
 DOMAIN-SUFFIX,wjx.top
 # 黑苹果屋网站 / add by Telegram user: 李白 / Date: 2025-09-20 01:20:48
 DOMAIN-SUFFIX,imacos.top
-# add by Telegram user: Aethersailor / Date: 2025-10-16 18:53:47
+# add by Telegram user: jy0530 / Date: 2025-10-16 18:53:47
 DOMAIN-SUFFIX,saduck.top
 # 财经网站 / add by Telegram user: Mouton / Date: 2025-10-18 22:48:47
 DOMAIN-SUFFIX,gangtise.com
@@ -1039,7 +1039,7 @@ DOMAIN-SUFFIX,6v520.net
 DOMAIN-SUFFIX,boyuemobile.com
 # 视频网站 / add by Telegram user: hvccff / Date: 2025-10-06 18:30:24
 DOMAIN-SUFFIX,ydayc.com
-# add by Telegram user: Aethersailor / Date: 2025-10-05 09:24:40
+# add by Telegram user: jy0530 / Date: 2025-10-05 09:24:40
 DOMAIN-SUFFIX,xzsckj.com
 # 阿里云技术 / add by Telegram user: conn / Date: 2025-10-04 23:36:18
 DOMAIN-SUFFIX,modelscope.net
@@ -1065,7 +1065,7 @@ DOMAIN-SUFFIX,ssjj2.com
 DOMAIN-SUFFIX,einfo-tech.com
 # add by Telegram user: 法兰西 / Date: 2025-09-22 20:12:53
 DOMAIN-SUFFIX,afeica.com
-# add by Telegram user: Aethersailor / Date: 2025-09-17 11:19:09
+# add by Telegram user: jy0530 / Date: 2025-09-17 11:19:09
 DOMAIN-SUFFIX,shuqiandiqiu.com
 # 我的世界服务器 / add by Telegram user: 💡💡 / Date: 2025-09-16 10:40:27
 DOMAIN-SUFFIX,oceando.cloud
@@ -1149,7 +1149,7 @@ DOMAIN-SUFFIX,tailgdd.com
 DOMAIN-SUFFIX,115cdn.de
 # Emby客户端 / add by Telegram user: Ritz / Date: 2025-08-27 21:36:58
 DOMAIN-SUFFIX,micu.hk
-# add by Telegram user: Aethersailor / Date: 2025-08-26 19:16:32
+# add by Telegram user: jy0530 / Date: 2025-08-26 19:16:32
 DOMAIN-SUFFIX,ugdocker.link
 
 # 以下域名已被收录，计划于 2025.10.6 删除
@@ -1218,7 +1218,7 @@ DOMAIN-SUFFIX,mtaokj.com
 DOMAIN-SUFFIX,huikao8.com
 # 华盛通 / add by Telegram user: 真怪誕呀 / Date: 2025-08-03 12:50:59
 DOMAIN-SUFFIX,hszq6.com
-# add by Telegram user: Aethersailor / Date: 2025-08-02 19:05:18
+# add by Telegram user: jy0530 / Date: 2025-08-02 19:05:18
 DOMAIN-SUFFIX,xixih.cc
 # 华盛通 / add by Telegram user: 真怪誕呀 / Date: 2025-08-01 15:15:35
 DOMAIN-SUFFIX,vbkrhk.com
@@ -1266,9 +1266,9 @@ DOMAIN-SUFFIX,bdcb.cc
 DOMAIN-SUFFIX,xopenbeta.com
 # 国内某骑行设备的网站 / add by Telegram user: 2. / Date: 2025-07-27 23:59:27
 DOMAIN-SUFFIX,igpsport.com
-# add by Telegram user: Aethersailor / Date: 2025-07-27 02:04:15
+# add by Telegram user: jy0530 / Date: 2025-07-27 02:04:15
 DOMAIN-SUFFIX,kmeila.com
-# add by Telegram user: Aethersailor / Date: 2025-07-26 16:01:18
+# add by Telegram user: jy0530 / Date: 2025-07-26 16:01:18
 DOMAIN-SUFFIX,dcgstd.com
 # add by Telegram user: P / Date: 2025-07-26 01:49:54
 DOMAIN-SUFFIX,scbaijia.com
@@ -1315,7 +1315,7 @@ DOMAIN-SUFFIX,dingdingzn.com
 DOMAIN-SUFFIX,737698.xyz
 # 企业博客 用的腾讯云cdn 更推荐直连 / add by Telegram user: 🤗 / Date: 2025-07-23 02:33:17
 DOMAIN-SUFFIX,znnu.com
-# add by Telegram user: Aethersailor / Date: 2025-07-22 23:46:20
+# add by Telegram user: jy0530 / Date: 2025-07-22 23:46:20
 DOMAIN-SUFFIX,jxjktzjt.com
 # add by Telegram user: kk / Date:2025-07-22 20:32:43
 DOMAIN-SUFFIX,snltty.com
@@ -1333,9 +1333,9 @@ DOMAIN-SUFFIX,crtyhr.com
 DOMAIN-SUFFIX,letaoedu.com
 # 个人网站 / add by Telegram user: Km / Date:2025-07-22 13:53:32
 DOMAIN-SUFFIX,sixloy428.top
-# add by Telegram user: Aethersailor / Date:2025-07-22 11:48:39
+# add by Telegram user: jy0530 / Date:2025-07-22 11:48:39
 DOMAIN-SUFFIX,hbctic.com
-# add by Telegram user: Aethersailor / Date:2025-07-22 11:41:34
+# add by Telegram user: jy0530 / Date:2025-07-22 11:41:34
 DOMAIN-SUFFIX,hbcof.com
 # add by Telegram user: Leo / Date:2025-07-22 11:07:09
 DOMAIN-SUFFIX,hexiny.com
@@ -1343,17 +1343,17 @@ DOMAIN-SUFFIX,hexiny.com
 DOMAIN-SUFFIX,armvm.com
 # 云手机 / add by Telegram user: hanshan / Date:2025-07-22 10:35:28
 DOMAIN-SUFFIX,xiaochuanyun.com
-# add by Telegram user: Aethersailor / Date:2025-07-22 04:14:28
+# add by Telegram user: jy0530 / Date:2025-07-22 04:14:28
 DOMAIN-SUFFIX,gxnnjidingkeji.top
-# add by Telegram user: Aethersailor / Date:2025-07-21 22:18:39
+# add by Telegram user: jy0530 / Date:2025-07-21 22:18:39
 DOMAIN-SUFFIX,gsgltz.com
-# Telegram user：Aethersailor / Date:2025-07-21
+# Telegram user：jy0530 / Date:2025-07-21
 DOMAIN-SUFFIX,gsnhcg.com
-# Telegram user：Aethersailor / Date:2025-07-21
+# Telegram user：jy0530 / Date:2025-07-21
 DOMAIN-SUFFIX,gsjkjt.com
-# Telegram user：Aethersailor / Date:2025-07-21
+# Telegram user：jy0530 / Date:2025-07-21
 DOMAIN-SUFFIX,gsstic.com
-# Telegram user：Aethersailor / Date:2025-07-21
+# Telegram user：jy0530 / Date:2025-07-21
 DOMAIN-SUFFIX,sxlljm.com
 #DOMAIN-SUFFIX,guanyierp.com
 #DOMAIN-SUFFIX,chememall.com

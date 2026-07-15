@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          canonical_repo="Aethersailor/Custom_OpenClash_Rules"
+          canonical_repo="jy0530/Custom_OpenClash_Rules"
           mixed_case_repo="$(REPO="$canonical_repo" RUN_ID="$RUN_ID" python3 - <<'PY'
           import hashlib
           import os

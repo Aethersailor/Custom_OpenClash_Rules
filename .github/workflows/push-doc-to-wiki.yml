@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   sync-to-wiki:
-    if: github.repository == 'Aethersailor/Custom_OpenClash_Rules'
+    if: github.repository == 'jy0530/Custom_OpenClash_Rules'
     runs-on: ubuntu-latest
 
     steps:
