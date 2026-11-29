@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1358
+# TOTAL: 1359
 
 payload:
   - DOMAIN-KEYWORD,m-team
@@ -802,6 +802,7 @@ payload:
   - DOMAIN-SUFFIX,moctory.com
   - DOMAIN-SUFFIX,modaiyun.com
   - DOMAIN-SUFFIX,modelscope.net
+  - DOMAIN-SUFFIX,mojuedu.com
   - DOMAIN-SUFFIX,monkeyray.net
   - DOMAIN-SUFFIX,montain.top
   - DOMAIN-SUFFIX,morefuntengyun.com
