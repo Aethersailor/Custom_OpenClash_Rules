@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1355
+# TOTAL: 1358
 
 payload:
   - DOMAIN-KEYWORD,m-team
@@ -428,6 +428,7 @@ payload:
   - DOMAIN-SUFFIX,fzshouji.com
   - DOMAIN-SUFFIX,fzvcolco.com
   - DOMAIN-SUFFIX,fzwqq.com
+  - DOMAIN-SUFFIX,g74.com
   - DOMAIN-SUFFIX,g7c3wqc.cc
   - DOMAIN-SUFFIX,gacicv.com
   - DOMAIN-SUFFIX,gaishitongshu.com
@@ -1252,6 +1253,7 @@ payload:
   - DOMAIN-SUFFIX,xzsckj.com
   - DOMAIN-SUFFIX,xzzhtc.com
   - DOMAIN-SUFFIX,yayi360.com
+  - DOMAIN-SUFFIX,yc027.com
   - DOMAIN-SUFFIX,ychpt.com
   - DOMAIN-SUFFIX,ycjintou.com
   - DOMAIN-SUFFIX,ycoo.net
@@ -1293,6 +1295,7 @@ payload:
   - DOMAIN-SUFFIX,yueyouqu.com
   - DOMAIN-SUFFIX,yunqin.online
   - DOMAIN-SUFFIX,yunzuoye.net
+  - DOMAIN-SUFFIX,yx007.com
   - DOMAIN-SUFFIX,yydsys.de
   - DOMAIN-SUFFIX,yyshub.top
   - DOMAIN-SUFFIX,yyxdmn.com
