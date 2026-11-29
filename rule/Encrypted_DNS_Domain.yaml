@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3569
+# TOTAL: 3567
 
 payload:
   - '+.003153.xyz'
@@ -1597,7 +1597,6 @@ payload:
   - '+.dns.skous.dedyn.io'
   - '+.dns.skrep.eu'
   - '+.dns.skrep.in'
-  - '+.dns.sktr.com.tr'
   - '+.dns.skuy.co.id'
   - '+.dns.sky-plex.com'
   - '+.dns.sledge.cc'
@@ -2742,7 +2741,6 @@ payload:
   - '+.n.5201344.xyz'
   - '+.n0.eu'
   - '+.n5.lsasss.com'
-  - '+.naganohara-yoimiya.momokko.moe'
   - '+.najiakeji.top'
   - '+.namdn.duckdns.org'
   - '+.nanopi.cybergroove.net'
