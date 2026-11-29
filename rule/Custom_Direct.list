@@ -338,6 +338,8 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Rule-Bot Client / Date: 2026-11-30 03:39:25
+DOMAIN-SUFFIX,open.ad.jp
 # add by Rule-Bot Client / Date: 2026-11-29 23:07:46
 DOMAIN-SUFFIX,03917003.com
 # add by Rule-Bot Client / Date: 2026-11-29 23:03:13
