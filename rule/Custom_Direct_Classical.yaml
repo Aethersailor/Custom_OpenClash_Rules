@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1360
+# TOTAL: 1361
 
 payload:
   - DOMAIN-KEYWORD,m-team
@@ -861,6 +861,7 @@ payload:
   - DOMAIN-SUFFIX,onesetapp.com
   - DOMAIN-SUFFIX,onetoken.sh
   - DOMAIN-SUFFIX,onetools.top
+  - DOMAIN-SUFFIX,open.ad.jp
   - DOMAIN-SUFFIX,openappfilter.com
   - DOMAIN-SUFFIX,opencool.top
   - DOMAIN-SUFFIX,openevai.com
