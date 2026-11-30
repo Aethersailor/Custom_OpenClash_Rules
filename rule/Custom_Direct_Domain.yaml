@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1350
+# TOTAL: 1351
 
 payload:
   - '+.00333118.com'
@@ -1297,6 +1297,7 @@ payload:
   - '+.yuanqidesk3.com'
   - '+.yueti.vip'
   - '+.yueyouqu.com'
+  - '+.yunchen888.com'
   - '+.yunqin.online'
   - '+.yunzuoye.net'
   - '+.yx007.com'
