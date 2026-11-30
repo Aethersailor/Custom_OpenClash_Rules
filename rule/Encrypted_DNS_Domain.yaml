@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3567
+# TOTAL: 3560
 
 payload:
   - '+.003153.xyz'
@@ -303,7 +303,6 @@ payload:
   - '+.adguard.shuting.idv.tw'
   - '+.adguard.sixxi.de'
   - '+.adguard.spaceindex.net'
-  - '+.adguard.spankula.xyz'
   - '+.adguard.sre.ovh'
   - '+.adguard.stealbit.com'
   - '+.adguard.stoian.top'
@@ -2204,7 +2203,6 @@ payload:
   - '+.f4f.es'
   - '+.facomunit.ddns.net'
   - '+.family.adguarddns.com'
-  - '+.family.dns.doubleangels.com'
   - '+.family.dns.dremaxx.com'
   - '+.family.dns.teknoholistik.com'
   - '+.family.dot.dns.yandex.net'
@@ -2527,7 +2525,6 @@ payload:
   - '+.jp2.ooroot.com'
   - '+.jpdns.cola16.app'
   - '+.jpdns.hker.me'
-  - '+.jpser.ra3.us'
   - '+.juicysalmon.ru'
   - '+.jujuba.cafuringa.org'
   - '+.jurre-home.duckdns.org'
@@ -2899,7 +2896,6 @@ payload:
   - '+.pablo-smartdns.duckdns.org'
   - '+.pad3w.pp.ua'
   - '+.padermail.net'
-  - '+.pan.yuhui.eu.org'
   - '+.panel.abolisub.ir'
   - '+.panel.joosh.ru'
   - '+.panser.web.id'
@@ -2915,7 +2911,6 @@ payload:
   - '+.paydns.wechatpay.cn'
   - '+.paydns.weixin.qq.com'
   - '+.pccoach.ddns.net'
-  - '+.pcgo.fun'
   - '+.pcornet.freeboxos.fr'
   - '+.pdns.elecura.net'
   - '+.pdns.faelix.net'
@@ -3240,7 +3235,6 @@ payload:
   - '+.sync.rokian.net'
   - '+.sysdev4.duckdns.org'
   - '+.szyrzyk.pl'
-  - '+.t.yuhui.eu.org'
   - '+.t2c.240130034.xyz'
   - '+.takhtakh.domyah.net'
   - '+.tartanbahn.eu.org'
@@ -3382,7 +3376,6 @@ payload:
   - '+.v.dnscrypt.uk'
   - '+.v.qdev.cc'
   - '+.v.recipes'
-  - '+.v.yuhui.eu.org'
   - '+.v0dka.ru'
   - '+.v1552270.hosted-by-vdsina.ru'
   - '+.v2-1.huwenqiang.xyz'
@@ -3421,6 +3414,7 @@ payload:
   - '+.voyage-s01.cloudku.technology'
   - '+.voyage-s02.cloudku.technology'
   - '+.voyagerz.hopto.org'
+  - '+.vpn.stroialliance.com'
   - '+.vpn.technicule.info'
   - '+.vps-1a.rokian.net'
   - '+.vps-1b.rokian.net'
@@ -3482,8 +3476,6 @@ payload:
   - '+.workcavestl.duckdns.org'
   - '+.wp-test.fvds.ru'
   - '+.wwqbsihvkxn.duckdns.org'
-  - '+.www.vpn.stroialliance.com'
-  - '+.www.yuhui.eu.org'
   - '+.wyx.cloud'
   - '+.x-o-x.duckdns.org'
   - '+.x.laoban.fun'
@@ -3527,6 +3519,7 @@ payload:
   - '+.yovbak.com'
   - '+.ys4.de'
   - '+.ytta.localhostaddr.biz.id'
+  - '+.yuhui.eu.org'
   - '+.yukito.duanzx.top'
   - '+.yul01.dnscry.pt'
   - '+.yundun.icu'
