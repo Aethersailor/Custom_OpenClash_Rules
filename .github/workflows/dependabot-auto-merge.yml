@@ -77,9 +77,6 @@ jobs:
             if jq -e 'any(.[]; . as $path | reduce ([{"regex":"^rule/Steam_CDN\\.list$","include":true},{"regex":"^py/generate_game_cdn\\.py$","include":true}][]) as $pattern (false; if ($path | test($pattern.regex)) then $pattern.include else . end))' <<<"$merged_files" >/dev/null; then
               gh workflow run 'auto-update-game-cdn.yml' --repo "$REPOSITORY" --ref "$BASE_BRANCH" || result=1
             fi
-            if jq -e 'any(.[]; . as $path | reduce ([{"regex":"^wiki/.*$","include":true},{"regex":"^mkdocs\\.yml$","include":true},{"regex":"^requirements\\-docs\\.txt$","include":true},{"regex":"^\\.github/workflows/pages\\.yml$","include":true}][]) as $pattern (false; if ($path | test($pattern.regex)) then $pattern.include else . end))' <<<"$merged_files" >/dev/null; then
-              gh workflow run 'pages.yml' --repo "$REPOSITORY" --ref "$BASE_BRANCH" || result=1
-            fi
             if jq -e true <<<"$merged_files" >/dev/null; then
               gh workflow run 'purge-jsdelivr.yml' --repo "$REPOSITORY" --ref "$BASE_BRANCH" -f before_sha="$before_sha" || result=1
             fi

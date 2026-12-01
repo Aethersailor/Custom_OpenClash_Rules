@@ -224,10 +224,8 @@ subconverter
 shell
 substore
 readme
-wiki
 docs
 validation
-pages
 sync
 deps
 security
@@ -290,29 +288,6 @@ docs(config)
 docs(shell)
 docs(substore)
 ```
-
-### Wiki and documentation site
-
-For content under:
-
-```text
-wiki/**
-```
-
-use:
-
-```text
-docs(wiki)
-```
-
-For documentation-site configuration or build dependencies such as:
-
-```text
-mkdocs.yml
-requirements-docs.txt
-```
-
-use `docs`, `build(docs)`, or `ci(pages)` according to the actual change.
 
 ### Subconverter templates
 
@@ -537,8 +512,6 @@ Select the scope from the automation's responsibility:
 ```text
 rule generation or rule refresh          -> rules
 repository validation                    -> validation
-wiki publishing or backup                -> wiki
-GitHub Pages deployment                   -> pages
 Dependabot automation                     -> deps
 CodeQL or security scanning               -> security
 jsDelivr cache purging                    -> cdn
@@ -551,8 +524,6 @@ Examples:
 ```text
 ci(rules): serialize generated rule commits
 ci(validation): validate Sub-Store filter syntax
-ci(wiki): back up wiki before publishing
-ci(pages): pin documentation build dependencies
 ci(overwrite): prevent stale submodule sync pushes
 ci(workflow): share the main branch writer queue
 ```
@@ -782,14 +753,11 @@ test(substore): cover empty node collections
 
 ci(rules): serialize generated rule commits
 ci(validation): validate complete Mihomo templates
-ci(wiki): prevent empty wiki backup commits
 ci(overwrite): reset stale submodule sync state
 ci(cdn): purge changed rule resources
 ci(workflow): serialize main branch writers
 
 docs(readme): expand configuration resource guide
-docs(wiki): clarify Fake-IP DNS routing
-build(docs): pin MkDocs dependencies
 chore(deps): bump CodeQL actions
 ```
 

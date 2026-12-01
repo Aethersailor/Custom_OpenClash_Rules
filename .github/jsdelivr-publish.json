@@ -10,8 +10,7 @@
     "overwrite",
     "rule",
     "script",
-    "shell",
-    "wiki"
+    "shell"
   ],
   "deferred_sources": [
     "rule/Custom_Direct.list",

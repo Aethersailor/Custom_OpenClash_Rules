@@ -23,7 +23,7 @@
 
 限流不是全账户费用上限。需要阻止 Workers、Durable Objects 和 D1 的超额计费时，应保留 Workers Free 套餐；免费额度耗尽会导致操作失败。付费套餐按超额用量计费，预算告警只通知、不停止用量。不要为此镜像启用 R2、Containers 或其他独立计费产品。
 
-备用快照包含根目录的 `README.md`、`LICENCE`，以及 `cfg/`（含 `cfg/yaml/`）、`icon/`、`overwrite/`、`rule/`、`script/`、`shell/`、`wiki/` 中的全部普通文件。各目录的 README 和 archived 内容也会保留。维护脚本目录 `.github/`、`py/` 以及只保存指针的第三方 Git 子模块不属于访客发布面。
+备用快照包含根目录的 `README.md`、`LICENCE`，以及 `cfg/`（含 `cfg/yaml/`）、`icon/`、`overwrite/`、`rule/`、`script/`、`shell/` 中的全部普通文件。各目录的 README 和 archived 内容也会保留。维护脚本目录 `.github/`、`py/` 以及只保存指针的第三方 Git 子模块不属于访客发布面。
 
 Wrangler 只注册以下路由，不接管 `git.asailor.org` 根路径或其他现有内容：
 
