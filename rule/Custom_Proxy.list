@@ -3,6 +3,10 @@
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # 强制代理列表，来自个人收集
 
+# Tailscale website
+DOMAIN,tailscale.com
+DOMAIN,www.tailscale.com
+
 # OpenClash 首页 IP 地址探测
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ipify.org

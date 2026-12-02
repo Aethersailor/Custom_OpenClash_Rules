@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Update Tailscale_STUN.list
+      - name: Update Tailscale source rules
         run: |
           python py/update_tailscale_stun.py
           python py/update_tailscale_stun.py --check
@@ -50,21 +50,21 @@ jobs:
             python py/update_tailscale_stun.py --check
           fi
 
-          if ! git diff --quiet -- . ':(exclude)rule/Tailscale_STUN.list'; then
-            echo "Updater modified files outside rule/Tailscale_STUN.list" >&2
+          if ! git diff --quiet -- . ':(exclude)rule/Tailscale_STUN.list' ':(exclude)rule/Custom_Direct.list'; then
+            echo "Updater modified files outside the two Tailscale source lists" >&2
             git status --short
             exit 1
           fi
 
           source_before_sha="$(git rev-parse HEAD)"
-          git add -- rule/Tailscale_STUN.list
+          git add -- rule/Tailscale_STUN.list rule/Custom_Direct.list
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Tailscale_STUN.list is already up to date."
+            echo "Tailscale source rules are already up to date."
             exit 0
           fi
 
-          git commit -m "chore(rules): refresh Tailscale STUN addresses"
+          git commit -m "chore(rules): refresh Tailscale DERP and STUN rules"
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "source_before_sha=$source_before_sha" >> "$GITHUB_OUTPUT"
