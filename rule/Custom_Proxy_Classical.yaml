@@ -1,10 +1,11 @@
 # Generated from rule/Custom_Proxy.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Proxy.list
-# TOTAL: 20
+# TOTAL: 21
 
 payload:
   - DOMAIN,tailscale.com
+  - DOMAIN,ts.net
   - DOMAIN,www.tailscale.com
   - DOMAIN-SUFFIX,7pzzv.us
   - DOMAIN-SUFFIX,arduino.cc
