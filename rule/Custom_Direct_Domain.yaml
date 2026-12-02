@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1454
+# TOTAL: 1455
 
 payload:
   - '+.00333118.com'
@@ -959,6 +959,7 @@ payload:
   - '+.registry.dockermirror.com'
   - '+.remo.video'
   - '+.rewards.bing.com'
+  - '+.rjche.com'
   - '+.rkgamingstore.com'
   - '+.ro1029mango.com'
   - '+.rockchips.net'

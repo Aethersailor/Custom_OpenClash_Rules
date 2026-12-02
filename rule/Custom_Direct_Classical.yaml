@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1657
+# TOTAL: 1658
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -1056,6 +1056,7 @@ payload:
   - DOMAIN-SUFFIX,registry.dockermirror.com
   - DOMAIN-SUFFIX,remo.video
   - DOMAIN-SUFFIX,rewards.bing.com
+  - DOMAIN-SUFFIX,rjche.com
   - DOMAIN-SUFFIX,rkgamingstore.com
   - DOMAIN-SUFFIX,ro1029mango.com
   - DOMAIN-SUFFIX,rockchips.net
