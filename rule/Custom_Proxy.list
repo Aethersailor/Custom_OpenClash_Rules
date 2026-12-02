@@ -6,6 +6,7 @@
 # Tailscale website
 DOMAIN,tailscale.com
 DOMAIN,www.tailscale.com
+DOMAIN,ts.net
 
 # OpenClash 首页 IP 地址探测
 DOMAIN-SUFFIX,ip.sb
