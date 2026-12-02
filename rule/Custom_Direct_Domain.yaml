@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1449
+# TOTAL: 1452
 
 payload:
   - '+.00333118.com'
@@ -100,6 +100,7 @@ payload:
   - '+.88996api.cloud'
   - '+.8dks.com'
   - '+.8kc.top'
+  - '+.8quan.com'
   - '+.8x14khzwmi.com'
   - '+.8z8dlsjkn2.com'
   - '+.900cha.com'
@@ -146,6 +147,7 @@ payload:
   - '+.aiyohoo.com'
   - '+.akamaihd.net'
   - '+.akamaized.net'
+  - '+.aliziku.com'
   - '+.allptt.com'
   - '+.allsaints.top'
   - '+.alonginwind.eu.org'
@@ -1152,6 +1154,7 @@ payload:
   - '+.vlan5.com'
   - '+.volcanomob.com'
   - '+.vpsjyz.com'
+  - '+.vr001.net'
   - '+.vryfh.top'
   - '+.vsoul.top'
   - '+.vtools.online'
