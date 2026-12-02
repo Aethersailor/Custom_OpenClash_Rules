@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1455
+# TOTAL: 1456
 
 payload:
   - '+.00333118.com'
@@ -1251,6 +1251,7 @@ payload:
   - '+.xn--estr6ge7tok1a.com'
   - '+.xn--id-ov2cb7n32b01yl6auun2bpzk4p2dgip.com'
   - '+.xn--mmz.cc'
+  - '+.xn--nsr30b.cc'
   - '+.xn--vhqr42drhf5k7b.com'
   - '+.xn--zfru1ggxt.fun'
   - '+.xopenbeta.com'
