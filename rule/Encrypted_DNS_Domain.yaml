@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3597
+# TOTAL: 3594
 
 payload:
   - '+.003153.xyz'
@@ -34,7 +34,6 @@ payload:
   - '+.2.dnscrypt-cert.quad9.net'
   - '+.2.dnscrypt-cert.shield-2.dnsbycomodo.com'
   - '+.20010114.xyz'
-  - '+.2024.laijy.top'
   - '+.220913.xyz'
   - '+.23.106.141.137.16clouds.com'
   - '+.233py.com'
@@ -1494,7 +1493,6 @@ payload:
   - '+.dns.pccoach.nl'
   - '+.dns.peb-schmidt.de'
   - '+.dns.periactes.com'
-  - '+.dns.pernika.net'
   - '+.dns.pesaventofilippo.com'
   - '+.dns.petqa.ru'
   - '+.dns.pgnhatrang.com'
@@ -2650,7 +2648,6 @@ payload:
   - '+.lothuscorp.com.br'
   - '+.lslnyjq.uk'
   - '+.luba.vpn.i81.ru'
-  - '+.lukscasino-479-tr.xyz'
   - '+.lukscasino-542-tr.xyz'
   - '+.lukscasino-929-tr.xyz'
   - '+.lunar-dns.de'
