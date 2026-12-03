@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1461
+# TOTAL: 1462
 
 payload:
   - '+.00333118.com'
@@ -804,6 +804,7 @@ payload:
   - '+.mifon.com'
   - '+.mifosy.com'
   - '+.mikus.ink'
+  - '+.mimipow.com'
   - '+.minekuai.com'
   - '+.minor-api-os.hoyoverse.com'
   - '+.miraiemby.com'
