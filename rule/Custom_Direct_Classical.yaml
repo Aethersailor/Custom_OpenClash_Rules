@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1666
+# TOTAL: 1671
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -631,6 +631,7 @@ payload:
   - DOMAIN-SUFFIX,haojieyun.com
   - DOMAIN-SUFFIX,haoxueche.com
   - DOMAIN-SUFFIX,harbourmooc.com
+  - DOMAIN-SUFFIX,haruhana.icu
   - DOMAIN-SUFFIX,hbcof.com
   - DOMAIN-SUFFIX,hbctic.com
   - DOMAIN-SUFFIX,hbymfswz.com
@@ -934,6 +935,7 @@ payload:
   - DOMAIN-SUFFIX,mytentv.com
   - DOMAIN-SUFFIX,myviewcloud.com
   - DOMAIN-SUFFIX,mzbcars.com
+  - DOMAIN-SUFFIX,n5m2m.cc
   - DOMAIN-SUFFIX,naitanghuyu.com
   - DOMAIN-SUFFIX,naixi.com
   - DOMAIN-SUFFIX,nanhuabx.com
@@ -953,6 +955,7 @@ payload:
   - DOMAIN-SUFFIX,nn.ci
   - DOMAIN-SUFFIX,no-mad-sub.one
   - DOMAIN-SUFFIX,nodcloud.com
+  - DOMAIN-SUFFIX,noth.me
   - DOMAIN-SUFFIX,noyer.eu.org
   - DOMAIN-SUFFIX,nq6jitu4y.com
   - DOMAIN-SUFFIX,nuanxinhm.com
@@ -1041,6 +1044,7 @@ payload:
   - DOMAIN-SUFFIX,qinglue.com
   - DOMAIN-SUFFIX,qiongshu.net
   - DOMAIN-SUFFIX,qiuquan.org
+  - DOMAIN-SUFFIX,qjfyx.com
   - DOMAIN-SUFFIX,qjmotorlink.com
   - DOMAIN-SUFFIX,qmeng.top
   - DOMAIN-SUFFIX,qmpx.net
@@ -1218,6 +1222,7 @@ payload:
   - DOMAIN-SUFFIX,tracker.ink
   - DOMAIN-SUFFIX,trjho.com
   - DOMAIN-SUFFIX,ts3.ink
+  - DOMAIN-SUFFIX,ttcl.top
   - DOMAIN-SUFFIX,ttshitu.com
   - DOMAIN-SUFFIX,tualatin.club
   - DOMAIN-SUFFIX,tulipsport.com
