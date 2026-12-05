@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1471
+# TOTAL: 1472
 
 payload:
   - '+.00333118.com'
@@ -1040,6 +1040,7 @@ payload:
   - '+.socbro.com'
   - '+.sofan.in'
   - '+.sollin.top'
+  - '+.soofun.online'
   - '+.soulteary.com'
   - '+.spisec.com'
   - '+.spst1.com'
