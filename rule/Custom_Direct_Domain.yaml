@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1470
+# TOTAL: 1471
 
 payload:
   - '+.00333118.com'
@@ -710,6 +710,7 @@ payload:
   - '+.kelexuexi.com'
   - '+.keyoo.com'
   - '+.kgithub.com'
+  - '+.kingfeer.com'
   - '+.kiwiot.com'
   - '+.kke.com.hk'
   - '+.kkmmy.com'
