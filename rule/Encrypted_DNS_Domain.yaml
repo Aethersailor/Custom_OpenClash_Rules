@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3629
+# TOTAL: 3618
 
 payload:
   - '+.003153.xyz'
@@ -406,7 +406,6 @@ payload:
   - '+.adns.3am.la'
   - '+.adns.onlinetools.rocks'
   - '+.adrubik.duckdns.org'
-  - '+.ads-doh.securedns.eu'
   - '+.ads.hunga1k47.com'
   - '+.ads.hunga1k47.win'
   - '+.ads.therman.eu'
@@ -1539,7 +1538,6 @@ payload:
   - '+.dns.prajwolbikramadhikari.com.np'
   - '+.dns.privado.ovh'
   - '+.dns.privateservices.pro'
-  - '+.dns.propheci.xyz'
   - '+.dns.proprietarypenguin.com'
   - '+.dns.prosto-helper.ru'
   - '+.dns.pttien.id.vn'
@@ -1732,7 +1730,6 @@ payload:
   - '+.dns.vectorsigma.ru'
   - '+.dns.veikus.com'
   - '+.dns.velyn.my.id'
-  - '+.dns.vemo.cc'
   - '+.dns.venclous.org'
   - '+.dns.vietdns.vn'
   - '+.dns.vinnyp.xyz'
@@ -1919,7 +1916,6 @@ payload:
   - '+.dnscdn.bai0012.com'
   - '+.dnscloud.pp.ua'
   - '+.dnsdoh.art'
-  - '+.dnsenc.com'
   - '+.dnses.alekberg.net'
   - '+.dnsforfamily.com'
   - '+.dnsforge.de'
@@ -2108,7 +2104,6 @@ payload:
   - '+.doh.safesurfer.io'
   - '+.doh.sb'
   - '+.doh.seby.io'
-  - '+.doh.securedns.eu'
   - '+.doh.serverhost.no'
   - '+.doh.sidnlabs.nl'
   - '+.doh.spairum.my.id'
@@ -2192,7 +2187,6 @@ payload:
   - '+.douglas.mebrak.fr'
   - '+.douglaster.com'
   - '+.dovpn.ddns.net'
-  - '+.download.nightfoxi.ru'
   - '+.draco.plan9-ns2.com'
   - '+.drahonn.pro'
   - '+.drandrade21.freeddns.org'
@@ -2616,7 +2610,6 @@ payload:
   - '+.kjmserwis.pl'
   - '+.knight1.de'
   - '+.kokesh.se'
-  - '+.kolobok2.duckdns.org'
   - '+.kombaina.com'
   - '+.komo4ek.ru'
   - '+.kondrcloud.ru'
@@ -2738,7 +2731,6 @@ payload:
   - '+.mijoregner.de'
   - '+.mikatos.de'
   - '+.mikewaddick.com'
-  - '+.mikezhang.xyz'
   - '+.mikrobill.dns-cloud.net'
   - '+.mil01.dnscry.pt'
   - '+.mimir.magicaobscura.de'
@@ -3316,7 +3308,6 @@ payload:
   - '+.testaghome.meshkov.info'
   - '+.testguard.meexx.de'
   - '+.tetra.aeins.at'
-  - '+.th1.dnsfinder.ir'
   - '+.th3rd.duckdns.org'
   - '+.thaibksri.duckdns.org'
   - '+.thakkali.teej.xyz'
@@ -3548,7 +3539,6 @@ payload:
   - '+.xbcpb668.com'
   - '+.xbox-dns.ru'
   - '+.xenergy.cc'
-  - '+.xfer.au'
   - '+.xholgm.top'
   - '+.xiaoxie.pro'
   - '+.xiaoxinhui.cn'
@@ -3601,7 +3591,6 @@ payload:
   - '+.zal01.dnscry.pt'
   - '+.zanty123456.myasustor.com'
   - '+.zapacasa.ddns.net'
-  - '+.zapranet.my.id'
   - '+.zaziss.com'
   - '+.zdn.ro'
   - '+.zetland.rm-ni.uk'
