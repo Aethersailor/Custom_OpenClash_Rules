@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1686
+# TOTAL: 1688
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -1012,6 +1012,7 @@ payload:
   - DOMAIN-SUFFIX,pheicloud.com
   - DOMAIN-SUFFIX,piedaochuan.top
   - DOMAIN-SUFFIX,pinshuxsw.com
+  - DOMAIN-SUFFIX,pistag.com
   - DOMAIN-SUFFIX,pixcheese.com
   - DOMAIN-SUFFIX,pjnoeru.top
   - DOMAIN-SUFFIX,pkghund.com
@@ -1287,6 +1288,7 @@ payload:
   - DOMAIN-SUFFIX,warmheart.top
   - DOMAIN-SUFFIX,wawo.cc
   - DOMAIN-SUFFIX,we-stats.com
+  - DOMAIN-SUFFIX,webchecks.site
   - DOMAIN-SUFFIX,webportal.top
   - DOMAIN-SUFFIX,webs.vc
   - DOMAIN-SUFFIX,weiguangshanyao.com

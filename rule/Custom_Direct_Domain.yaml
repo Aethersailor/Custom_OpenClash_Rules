@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1483
+# TOTAL: 1485
 
 payload:
   - '+.00333118.com'
@@ -915,6 +915,7 @@ payload:
   - '+.pheicloud.com'
   - '+.piedaochuan.top'
   - '+.pinshuxsw.com'
+  - '+.pistag.com'
   - '+.pixcheese.com'
   - '+.pjnoeru.top'
   - '+.pkghund.com'
@@ -1190,6 +1191,7 @@ payload:
   - '+.warmheart.top'
   - '+.wawo.cc'
   - '+.we-stats.com'
+  - '+.webchecks.site'
   - '+.webportal.top'
   - '+.webs.vc'
   - '+.weiguangshanyao.com'
