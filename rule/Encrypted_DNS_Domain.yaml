@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3590
+# TOTAL: 3588
 
 payload:
   - '+.003153.xyz'
@@ -540,7 +540,6 @@ payload:
   - '+.arcticstorm.ru'
   - '+.area51.mywire.org'
   - '+.argus1.jcconnell.com'
-  - '+.aridia.ru'
   - '+.arm.adblocker.eu.org'
   - '+.armjp.chungyu.com'
   - '+.armm.duckdns.org'
@@ -1569,7 +1568,6 @@ payload:
   - '+.dns.rl-analytix.de'
   - '+.dns.roedel.cloud'
   - '+.dns.rogpurs.com'
-  - '+.dns.romain.tech'
   - '+.dns.ronc.ru'
   - '+.dns.rotunneling.net'
   - '+.dns.rubyfish.cn'
