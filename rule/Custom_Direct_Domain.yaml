@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1494
+# TOTAL: 1496
 
 payload:
   - '+.00333118.com'
@@ -93,6 +93,7 @@ payload:
   - '+.7sef.com'
   - '+.800686.xyz'
   - '+.80168930.com'
+  - '+.80597668.com'
   - '+.847ds.com'
   - '+.85sc.com'
   - '+.86656.net'
@@ -108,6 +109,7 @@ payload:
   - '+.900cha.com'
   - '+.91biu.work'
   - '+.91shenfan.com'
+  - '+.92431820.com'
   - '+.975135.xyz'
   - '+.97973399.com'
   - '+.985hezi.com'
