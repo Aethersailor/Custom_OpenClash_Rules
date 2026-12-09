@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1496
+# TOTAL: 1497
 
 payload:
   - '+.00333118.com'
@@ -1270,6 +1270,7 @@ payload:
   - '+.xingmojs.com'
   - '+.xingpaste.com'
   - '+.xingyaozhilian.com'
+  - '+.xinjngtech.com'
   - '+.xinstall.top'
   - '+.xinxinlan.ink'
   - '+.xinyonghome.com'
