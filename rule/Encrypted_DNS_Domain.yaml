@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3588
+# TOTAL: 3592
 
 payload:
   - '+.003153.xyz'
@@ -1616,6 +1616,7 @@ payload:
   - '+.dns.skous.dedyn.io'
   - '+.dns.skrep.eu'
   - '+.dns.skrep.in'
+  - '+.dns.sktr.com.tr'
   - '+.dns.skuy.co.id'
   - '+.dns.sky-plex.com'
   - '+.dns.sledge.cc'
@@ -1888,6 +1889,7 @@ payload:
   - '+.dns6.web.id'
   - '+.dns8.org'
   - '+.dns9.quad9.net'
+  - '+.dns9999.duckdns.org'
   - '+.dnsadguard.destaafif.my.id'
   - '+.dnsbk.wns.watch'
   - '+.dnsblock.grisumedia.de'
@@ -2232,6 +2234,7 @@ payload:
   - '+.fanscloud.net'
   - '+.faradns.net'
   - '+.faradns2.net'
+  - '+.farewellkou.click'
   - '+.fargos2.dns.army'
   - '+.fauran-dns.duckdns.org'
   - '+.fdns1.dismail.de'
@@ -2586,6 +2589,7 @@ payload:
   - '+.kiwifunke.duckdns.org'
   - '+.kjmserwis.pl'
   - '+.knight1.de'
+  - '+.ko-18948-tr.xyz'
   - '+.kokesh.se'
   - '+.kombaina.com'
   - '+.komo4ek.ru'
