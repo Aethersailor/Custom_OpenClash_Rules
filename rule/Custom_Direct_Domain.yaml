@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1497
+# TOTAL: 1498
 
 payload:
   - '+.00333118.com'
@@ -494,6 +494,7 @@ payload:
   - '+.goofish.pro'
   - '+.googoc.com'
   - '+.gootho.com'
+  - '+.gou.fan'
   - '+.gpetrip.com'
   - '+.gpgwx.com'
   - '+.greennet-inc.com'
