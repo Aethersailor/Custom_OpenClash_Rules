@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1499
+# TOTAL: 1500
 
 payload:
   - '+.00333118.com'
@@ -422,6 +422,7 @@ payload:
   - '+.fm-vip.com'
   - '+.fnspeed.net'
   - '+.fofuai.com'
+  - '+.fosunxcz.com'
   - '+.founderyt.com'
   - '+.fowep.com'
   - '+.freetv.top'
