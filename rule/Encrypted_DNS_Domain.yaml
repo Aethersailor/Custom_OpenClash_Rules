@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3592
+# TOTAL: 3593
 
 payload:
   - '+.003153.xyz'
@@ -1092,6 +1092,7 @@ payload:
   - '+.dns.eddi.net'
   - '+.dns.edgeburnmedia.com'
   - '+.dns.edgeworkssystems.ca'
+  - '+.dns.edgy.network'
   - '+.dns.edison42.dev'
   - '+.dns.efficientdocuments.com'
   - '+.dns.ekinao.com'
