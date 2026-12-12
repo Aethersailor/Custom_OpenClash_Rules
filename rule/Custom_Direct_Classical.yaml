@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1720
+# TOTAL: 1724
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -153,6 +153,7 @@ payload:
   - DOMAIN-SUFFIX,43645202.com
   - DOMAIN-SUFFIX,4399zmxy.com
   - DOMAIN-SUFFIX,44nc.com
+  - DOMAIN-SUFFIX,477zw3.com
   - DOMAIN-SUFFIX,4942.cc
   - DOMAIN-SUFFIX,4kgj.com
   - DOMAIN-SUFFIX,4kzn.cc
@@ -837,6 +838,7 @@ payload:
   - DOMAIN-SUFFIX,koebpmhcce.com
   - DOMAIN-SUFFIX,kuaicha888.com
   - DOMAIN-SUFFIX,kudashi.com
+  - DOMAIN-SUFFIX,kukecun.com
   - DOMAIN-SUFFIX,kukongjian.com
   - DOMAIN-SUFFIX,kuktxu.com
   - DOMAIN-SUFFIX,kuleu.com
@@ -1168,6 +1170,7 @@ payload:
   - DOMAIN-SUFFIX,sofan.in
   - DOMAIN-SUFFIX,sollin.top
   - DOMAIN-SUFFIX,soofun.online
+  - DOMAIN-SUFFIX,sososhu.com
   - DOMAIN-SUFFIX,soulteary.com
   - DOMAIN-SUFFIX,spisec.com
   - DOMAIN-SUFFIX,spst1.com
@@ -1355,6 +1358,7 @@ payload:
   - DOMAIN-SUFFIX,xbcloudprint.com
   - DOMAIN-SUFFIX,xbgjw.com
   - DOMAIN-SUFFIX,xboxfan.com
+  - DOMAIN-SUFFIX,xddxs.info
   - DOMAIN-SUFFIX,xdqtech.com
   - DOMAIN-SUFFIX,xdtool.com
   - DOMAIN-SUFFIX,xesabc.com
