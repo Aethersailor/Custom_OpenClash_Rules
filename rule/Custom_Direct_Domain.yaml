@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1511
+# TOTAL: 1512
 
 payload:
   - '+.00333118.com'
@@ -281,6 +281,7 @@ payload:
   - '+.chinatle.com'
   - '+.chixiatech.com'
   - '+.chocolateswap.com'
+  - '+.chuangke.tv'
   - '+.chuguansmart.com'
   - '+.chujingapp.com'
   - '+.chushi.cool'

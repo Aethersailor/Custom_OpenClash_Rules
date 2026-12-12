@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1714
+# TOTAL: 1715
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -378,6 +378,7 @@ payload:
   - DOMAIN-SUFFIX,chinatle.com
   - DOMAIN-SUFFIX,chixiatech.com
   - DOMAIN-SUFFIX,chocolateswap.com
+  - DOMAIN-SUFFIX,chuangke.tv
   - DOMAIN-SUFFIX,chuguansmart.com
   - DOMAIN-SUFFIX,chujingapp.com
   - DOMAIN-SUFFIX,chushi.cool
