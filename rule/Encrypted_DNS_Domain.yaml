@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3593
+# TOTAL: 3592
 
 payload:
   - '+.003153.xyz'
@@ -711,7 +711,6 @@ payload:
   - '+.cryptostorm.is'
   - '+.cryptroute.com'
   - '+.cube.neubsi.at'
-  - '+.cubedns.com'
   - '+.curser.dev'
   - '+.cvt-ic-us-adns-001.clearviewtechnology.net'
   - '+.cvt01.dnscry.pt'
