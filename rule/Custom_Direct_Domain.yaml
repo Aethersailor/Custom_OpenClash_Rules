@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1512
+# TOTAL: 1515
 
 payload:
   - '+.00333118.com'
@@ -779,6 +779,7 @@ payload:
   - '+.loveutips.com'
   - '+.lsbj365.com'
   - '+.lsposed.zip'
+  - '+.ltxs.la'
   - '+.lty02.com'
   - '+.lucky.gd'
   - '+.lujiangct.top'
@@ -929,6 +930,7 @@ payload:
   - '+.pdhnx.com'
   - '+.pheicloud.com'
   - '+.piedaochuan.top'
+  - '+.pinshuke1.com'
   - '+.pinshuxsw.com'
   - '+.pistag.com'
   - '+.pixcheese.com'
@@ -1248,6 +1250,7 @@ payload:
   - '+.wxdw.top'
   - '+.wyswgb.com'
   - '+.x-gpu.com'
+  - '+.x23wxw6.com'
   - '+.x86pi.com'
   - '+.xaippc.com'
   - '+.xbcloudprint.com'
