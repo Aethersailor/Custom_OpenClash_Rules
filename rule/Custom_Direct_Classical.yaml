@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1732
+# TOTAL: 1733
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -469,6 +469,7 @@ payload:
   - DOMAIN-SUFFIX,dtinsure.com
   - DOMAIN-SUFFIX,dtproj.top
   - DOMAIN-SUFFIX,dushe1.app
+  - DOMAIN-SUFFIX,duswx.com
   - DOMAIN-SUFFIX,dw2.co
   - DOMAIN-SUFFIX,dw8.co
   - DOMAIN-SUFFIX,dw9.co
