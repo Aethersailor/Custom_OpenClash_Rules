@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1533
+# TOTAL: 1535
 
 payload:
   - '+.00333118.com'
@@ -178,6 +178,7 @@ payload:
   - '+.aocdisplays.com'
   - '+.aoxox.com'
   - '+.ap-leasing.com'
+  - '+.apicx.asia'
   - '+.apm-log-upload-os.hoyoverse.com'
   - '+.appracle.com'
   - '+.aqtwwx.net'
@@ -905,6 +906,7 @@ payload:
   - '+.oceando.cloud'
   - '+.oemdss.com'
   - '+.ohdnhxj.com'
+  - '+.oiapi.net'
   - '+.ok321.top'
   - '+.omq.cc'
   - '+.onebuygz.com'
