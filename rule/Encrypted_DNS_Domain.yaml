@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3592
+# TOTAL: 3595
 
 payload:
   - '+.003153.xyz'
@@ -1052,6 +1052,7 @@ payload:
   - '+.dns.dev-umbrellagov.com'
   - '+.dns.dewei.dev'
   - '+.dns.dgea.fr'
+  - '+.dns.dget.top'
   - '+.dns.dhemant.observer'
   - '+.dns.diarbagus.id'
   - '+.dns.digitale-gesellschaft.ch'
@@ -1559,6 +1560,7 @@ payload:
   - '+.dns.retakecs.com'
   - '+.dns.reveliq.ai'
   - '+.dns.rewire.bd'
+  - '+.dns.reytech.web.id'
   - '+.dns.rgnv.dev'
   - '+.dns.rhscz.eu'
   - '+.dns.rin.sh'
@@ -1785,6 +1787,7 @@ payload:
   - '+.dns.yyaan.top'
   - '+.dns.zarchbox.fr'
   - '+.dns.zemows.industries'
+  - '+.dns.zfysora.com'
   - '+.dns.zky666.fun'
   - '+.dns.zmobiletech.com'
   - '+.dns.zombire.ru'
@@ -2041,7 +2044,6 @@ payload:
   - '+.doh.lacontrevoie.fr'
   - '+.doh.li'
   - '+.doh.libredns.gr'
-  - '+.doh.libredns.org'
   - '+.doh.luigi.nexific.it'
   - '+.doh.lujiacai.top'
   - '+.doh.lv'
@@ -2157,6 +2159,7 @@ payload:
   - '+.dot.northeu.pi-dns.com'
   - '+.dot.pub'
   - '+.dot.quickline.ch'
+  - '+.dot.reytech.web.id'
   - '+.dot.seby.io'
   - '+.dot.tiar.app'
   - '+.dot.tooli.ca'
