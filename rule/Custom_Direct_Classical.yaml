@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1741
+# TOTAL: 1742
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -242,6 +242,7 @@ payload:
   - DOMAIN-SUFFIX,agentkey.app
   - DOMAIN-SUFFIX,agentscope.io
   - DOMAIN-SUFFIX,agi2rjr.cc
+  - DOMAIN-SUFFIX,ahao.sale
   - DOMAIN-SUFFIX,ahlt10010.com
   - DOMAIN-SUFFIX,aibeike.com
   - DOMAIN-SUFFIX,aibox.eu.org
