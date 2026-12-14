@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3595
+# TOTAL: 3592
 
 payload:
   - '+.003153.xyz'
@@ -2159,7 +2159,6 @@ payload:
   - '+.dot.northeu.pi-dns.com'
   - '+.dot.pub'
   - '+.dot.quickline.ch'
-  - '+.dot.reytech.web.id'
   - '+.dot.seby.io'
   - '+.dot.tiar.app'
   - '+.dot.tooli.ca'
@@ -3170,8 +3169,6 @@ payload:
   - '+.servis4u.top'
   - '+.setayou.home.kg'
   - '+.sg-119.cattery.work'
-  - '+.sg-w-f-1.nashkan.net'
-  - '+.sg-w-p-1.nashkan.net'
   - '+.sg.101818.xyz'
   - '+.sg.rslvr.eu'
   - '+.sg.yepdns.com'
