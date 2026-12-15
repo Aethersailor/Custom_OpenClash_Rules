@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3592
+# TOTAL: 3590
 
 payload:
   - '+.003153.xyz'
@@ -318,7 +318,6 @@ payload:
   - '+.adguard.tetnet.net'
   - '+.adguard.theil.dev'
   - '+.adguard.tiags.fr'
-  - '+.adguard.timoz.fr'
   - '+.adguard.titov.es'
   - '+.adguard.treexhd.me'
   - '+.adguard.trevorpease.me'
@@ -1059,7 +1058,6 @@ payload:
   - '+.dns.digitalsize.net'
   - '+.dns.dimantus.com'
   - '+.dns.dionperera.com'
-  - '+.dns.dlinders.nl'
   - '+.dns.dns-53.com'
   - '+.dns.dns-53.uk'
   - '+.dns.dns-53.us'
@@ -1628,7 +1626,6 @@ payload:
   - '+.dns.sneakypanda.org'
   - '+.dns.sogemoge.art'
   - '+.dns.soldier.terumi.club'
-  - '+.dns.spil.co.id'
   - '+.dns.spirio.fr'
   - '+.dns.srinivasrao.co.in'
   - '+.dns.sshub.win'
@@ -1754,6 +1751,7 @@ payload:
   - '+.dns.wryhf.com'
   - '+.dns.xcapenet.ru'
   - '+.dns.xdefense.in'
+  - '+.dns.xdp.es'
   - '+.dns.xhost.tw'
   - '+.dns.xinwujiang.cn'
   - '+.dns.xiumu.org'
@@ -1901,7 +1899,6 @@ payload:
   - '+.dnscdn.bai0012.com'
   - '+.dnscloud.pp.ua'
   - '+.dnsdoh.art'
-  - '+.dnsenc.com'
   - '+.dnses.alekberg.net'
   - '+.dnsforfamily.com'
   - '+.dnsforge.de'
@@ -2645,6 +2642,7 @@ payload:
   - '+.lion.yazilimatolye.com'
   - '+.lis01.dnscry.pt'
   - '+.lis02.dnscry.pt'
+  - '+.lite.xdp.es'
   - '+.llk01.dnscry.pt'
   - '+.loadlow.me'
   - '+.logs.danamas.net'
