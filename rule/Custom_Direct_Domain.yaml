@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1545
+# TOTAL: 1546
 
 payload:
   - '+.00333118.com'
@@ -408,6 +408,7 @@ payload:
   - '+.eyosc.com'
   - '+.f691ax6.cc'
   - '+.faka163.com'
+  - '+.faramita.cloud'
   - '+.fastify.cc'
   - '+.fb71ef91e1014.beer'
   - '+.fdfinvoice.com'
