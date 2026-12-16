@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1548
+# TOTAL: 1549
 
 payload:
   - '+.00333118.com'
@@ -1147,6 +1147,7 @@ payload:
   - '+.tcp.pub'
   - '+.tcp5.com'
   - '+.tcy365.net'
+  - '+.tdp.fan'
   - '+.tdrgame.top'
   - '+.teoyouth.com'
   - '+.terra-master.com'
