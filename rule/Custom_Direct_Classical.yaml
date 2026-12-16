@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1752
+# TOTAL: 1753
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -1290,6 +1290,7 @@ payload:
   - DOMAIN-SUFFIX,ttcl.top
   - DOMAIN-SUFFIX,ttshitu.com
   - DOMAIN-SUFFIX,tualatin.club
+  - DOMAIN-SUFFIX,tuihaowu.com
   - DOMAIN-SUFFIX,tulipsport.com
   - DOMAIN-SUFFIX,tumukaoyan.com
   - DOMAIN-SUFFIX,tuxing.art
