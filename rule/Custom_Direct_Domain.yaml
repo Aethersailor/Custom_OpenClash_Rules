@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1554
+# TOTAL: 1556
 
 payload:
   - '+.00333118.com'
@@ -946,6 +946,7 @@ payload:
   - '+.packertec.com'
   - '+.paijitang.com'
   - '+.pailedi.com'
+  - '+.panel-tag.com'
   - '+.panjue.com'
   - '+.panso.vip'
   - '+.paojiaoyun.com'
@@ -1092,6 +1093,7 @@ payload:
   - '+.skxvc.com'
   - '+.skyts.net'
   - '+.smartbed.ink'
+  - '+.smartpanle.com'
   - '+.smartryan.com'
   - '+.smw9t0a.cc'
   - '+.snfox.com'
