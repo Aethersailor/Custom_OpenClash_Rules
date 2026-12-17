@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1552
+# TOTAL: 1553
 
 payload:
   - '+.00333118.com'
@@ -314,6 +314,7 @@ payload:
   - '+.code-relay.com'
   - '+.code.fun'
   - '+.codeloop.top'
+  - '+.codetree.top'
   - '+.coffee-iot.com'
   - '+.cone-x.com'
   - '+.congmiqq.com'
