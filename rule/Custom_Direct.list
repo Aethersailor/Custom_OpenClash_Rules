@@ -623,6 +623,8 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# 智慧树（知到）网课平台部分重定向地址 / add by Telegram user: Solntse_332 / Date: 2026-12-18 23:34:09
+DOMAIN-SUFFIX,polymas.com
 # add by Rule-Bot Client / Date: 2026-12-18 18:56:12
 DOMAIN-SUFFIX,fileshider.com
 # add by Rule-Bot Client / Date: 2026-12-18 07:54:33
