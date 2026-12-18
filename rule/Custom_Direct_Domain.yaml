@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1557
+# TOTAL: 1558
 
 payload:
   - '+.00333118.com'
@@ -972,6 +972,7 @@ payload:
   - '+.plusus1.younoyes.com'
   - '+.plusus2.younoyes.com'
   - '+.plusus3.younoyes.com'
+  - '+.polymas.com'
   - '+.ponyemu.com'
   - '+.pookcdn.net'
   - '+.pool.ntp.org'
