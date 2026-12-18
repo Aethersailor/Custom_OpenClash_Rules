@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3562
+# TOTAL: 3561
 
 payload:
   - '+.003153.xyz'
@@ -2545,7 +2545,6 @@ payload:
   - '+.k03.dedyn.io'
   - '+.k3n.pw'
   - '+.ka4tmb.duckdns.org'
-  - '+.kaandikec.com'
   - '+.kaiser.int.eu.org'
   - '+.kaiwu.xyz'
   - '+.kakawka05.duckdns.org'
