@@ -21,6 +21,9 @@ jobs:
       contents: read
       actions: read
       security-events: write
+    env:
+      # Favor fast JVM startup for the short-lived CodeQL CLI commands.
+      JAVA_TOOL_OPTIONS: -XX:TieredStopAtLevel=1
     strategy:
       fail-fast: false
       matrix:
@@ -42,7 +45,28 @@ jobs:
         languages: ${{ matrix.language }}
         build-mode: ${{ matrix.build-mode }}
         queries: security-and-quality
+        db-location: /dev/shm/codeql-databases
     - name: Upload CodeQL results
+      id: analyze
       uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4
       with:
         category: /language:${{ matrix.language }}
+        # Database upload already gives GitHub time to process the SARIF.
+        wait-for-processing: ${{ github.event_name == 'pull_request' || github.actor == 'dependabot[bot]' }}
+    - name: Confirm CodeQL processing
+      if: github.event_name != 'pull_request' && github.actor != 'dependabot[bot]'
+      env:
+        GH_TOKEN: ${{ github.token }}
+        SARIF_ID: ${{ steps.analyze.outputs.sarif-id }}
+      run: |
+        for delay in 0 1 2 4 8 16 32 48 48; do
+          sleep "$delay"
+          status=$(gh api "repos/$GITHUB_REPOSITORY/code-scanning/sarifs/${SARIF_ID:?}" --jq .processing_status) || continue
+          case "$status" in
+            complete) exit 0 ;;
+            pending) continue ;;
+            *) echo "::error::CodeQL processing status: $status"; exit 1 ;;
+          esac
+        done
+        echo "::error::Could not confirm CodeQL processing for $SARIF_ID"
+        exit 1
