@@ -623,6 +623,8 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Rule-Bot Client / Date: 2026-12-20 15:29:00
+DOMAIN-SUFFIX,lanjiemao.com
 # add by Rule-Bot Client / Date: 2026-12-19 16:15:32
 DOMAIN-SUFFIX,phd3wfh.com
 # add by Rule-Bot Client / Date: 2026-12-19 14:02:04
