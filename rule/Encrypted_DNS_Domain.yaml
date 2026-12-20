@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3560
+# TOTAL: 3558
 
 payload:
   - '+.003153.xyz'
@@ -866,7 +866,6 @@ payload:
   - '+.dns.acezy.top'
   - '+.dns.adfreedns.org'
   - '+.dns.adguard.com'
-  - '+.dns.adguarddns.com'
   - '+.dns.adnull.com'
   - '+.dns.adrianlam.com'
   - '+.dns.adriason.co.uk'
@@ -2683,7 +2682,6 @@ payload:
   - '+.mdns.vseti.top'
   - '+.mechanikdns.kozow.com'
   - '+.mediavault.ee'
-  - '+.meganerd.nl'
   - '+.megumin.is.my.waifu.cz'
   - '+.mel01.dnscry.pt'
   - '+.meowless.club'
