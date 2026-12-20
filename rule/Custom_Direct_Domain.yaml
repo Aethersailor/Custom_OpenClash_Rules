@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1562
+# TOTAL: 1563
 
 payload:
   - '+.00333118.com'
@@ -1227,6 +1227,7 @@ payload:
   - '+.ulife.group'
   - '+.uploadlog.com'
   - '+.upoem1.com'
+  - '+.uqitong.top'
   - '+.us.ci'
   - '+.v-koolsh.com'
   - '+.vanjee.net'
