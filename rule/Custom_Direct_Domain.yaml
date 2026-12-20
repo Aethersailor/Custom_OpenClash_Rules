@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1565
+# TOTAL: 1567
 
 payload:
   - '+.00333118.com'
@@ -243,6 +243,7 @@ payload:
   - '+.bsbsb.top'
   - '+.btgpy.com'
   - '+.btsel5g.cc'
+  - '+.bua.pp.ua'
   - '+.bunny.net'
   - '+.bvmlt.top'
   - '+.bxjddjt.com'
@@ -815,6 +816,7 @@ payload:
   - '+.luxiangwu.com'
   - '+.lw5.co'
   - '+.lx51ib3szv.cc'
+  - '+.lybua.top'
   - '+.lyihub.com'
   - '+.lyilife.com'
   - '+.lzgame.top'
