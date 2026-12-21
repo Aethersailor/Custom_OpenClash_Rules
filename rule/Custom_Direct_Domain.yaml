@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1571
+# TOTAL: 1572
 
 payload:
   - '+.00333118.com'
@@ -1004,6 +1004,7 @@ payload:
   - '+.qdgsny.com'
   - '+.qianfan.app'
   - '+.qiankunshopping.com'
+  - '+.qianliu.com'
   - '+.qianuni.com'
   - '+.qianxuecloud.com'
   - '+.qianxueyunke.com'
