@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1580
+# TOTAL: 1581
 
 payload:
   - '+.00333118.com'
@@ -381,6 +381,7 @@ payload:
   - '+.dockerpull.pw'
   - '+.dothantech.com'
   - '+.douqq.com'
+  - '+.drefine.com'
   - '+.dropiy.com'
   - '+.drvceo.com'
   - '+.dskj-ops.com'
