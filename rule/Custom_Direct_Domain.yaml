@@ -1,12 +1,13 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1577
+# TOTAL: 1580
 
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
   - '+.028zk01.net'
+  - '+.029xxj.com'
   - '+.03241119.xyz'
   - '+.03917003.com'
   - '+.04805545.com'
@@ -203,6 +204,7 @@ payload:
   - '+.azpromotion.com'
   - '+.azurpromilia.com'
   - '+.b675211.com'
+  - '+.b7du3wmxlz.com'
   - '+.b7f3192.com'
   - '+.ba-hospital.com'
   - '+.babawar.com'
@@ -422,6 +424,7 @@ payload:
   - '+.fb71ef91e1014.beer'
   - '+.fdfinvoice.com'
   - '+.feihengip.com'
+  - '+.feilingheit.com'
   - '+.feiniaobt.com'
   - '+.feiniugo.com'
   - '+.feiyujiaju.com'
