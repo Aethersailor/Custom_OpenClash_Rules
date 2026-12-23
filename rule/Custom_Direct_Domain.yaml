@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1589
+# TOTAL: 1593
 
 payload:
   - '+.00333118.com'
@@ -155,6 +155,7 @@ payload:
   - '+.aidien.fun'
   - '+.aidream.website'
   - '+.aigodlike.com'
+  - '+.aimes-soft.com'
   - '+.ainfinit.com'
   - '+.aisnogames.com'
   - '+.aistudio-app.com'
@@ -585,6 +586,7 @@ payload:
   - '+.hclassplatform.com'
   - '+.hdbz.net'
   - '+.hdcm00.com'
+  - '+.hddtool.com'
   - '+.heifeichixu.com'
   - '+.heiliao.com'
   - '+.hellotalk.com'
@@ -839,6 +841,7 @@ payload:
   - '+.machtalk.net'
   - '+.manbangcredit.com'
   - '+.manfuz.co'
+  - '+.maoyumeng.club'
   - '+.maticooads.com'
   - '+.maxdo.tech'
   - '+.mayihttp.com'
@@ -881,6 +884,7 @@ payload:
   - '+.miraiemby.com'
   - '+.misoso.cc'
   - '+.mixly.org'
+  - '+.mmlinux.com'
   - '+.mobai.sbs'
   - '+.mobbananagame.com'
   - '+.mochadj.com'
