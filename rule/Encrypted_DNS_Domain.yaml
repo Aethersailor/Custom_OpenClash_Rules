@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3587
+# TOTAL: 3584
 
 payload:
   - '+.003153.xyz'
@@ -401,7 +401,6 @@ payload:
   - '+.adhome.maige.fun'
   - '+.adk.qcloud.work'
   - '+.adl.adfilter.net'
-  - '+.adl01.dnscry.pt'
   - '+.admin-dns.unpak.ac.id'
   - '+.admir21.ru'
   - '+.adns.3am.la'
@@ -585,7 +584,6 @@ payload:
   - '+.beatquantum.com'
   - '+.beautifullife.eu.org'
   - '+.beautifulthings.eu.org'
-  - '+.bei01.dnscry.pt'
   - '+.bella.981377612.xyz'
   - '+.berd.moe'
   - '+.bg.rslvr.eu'
@@ -606,6 +604,7 @@ payload:
   - '+.block.coconut.id'
   - '+.blockdns.com'
   - '+.blocker.thethorsens.org'
+  - '+.blockerads.multimediaconcept.fr'
   - '+.blog.kimiblock.top'
   - '+.blog2.amlegion.org'
   - '+.blokuj.ujwie.co'
@@ -878,6 +877,7 @@ payload:
   - '+.dns.acezy.top'
   - '+.dns.adfreedns.org'
   - '+.dns.adguard.com'
+  - '+.dns.adguarddns.com'
   - '+.dns.adnull.com'
   - '+.dns.adrianlam.com'
   - '+.dns.adriason.co.uk'
@@ -1188,7 +1188,6 @@ payload:
   - '+.dns.grqu.de'
   - '+.dns.gsmseti.net'
   - '+.dns.guard.io'
-  - '+.dns.guardmydns.com'
   - '+.dns.gupthabrothers.in'
   - '+.dns.gussguss.ovh'
   - '+.dns.gutwe.in'
@@ -2123,7 +2122,6 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
-  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2535,7 +2533,6 @@ payload:
   - '+.jimmyshjj.top'
   - '+.jit.ddns.net'
   - '+.jkdns.me'
-  - '+.jkt01.dnscry.pt'
   - '+.jnb01.dnscry.pt'
   - '+.jnb02.dnscry.pt'
   - '+.jnprd.com'
@@ -2651,6 +2648,7 @@ payload:
   - '+.lite.xdp.es'
   - '+.llk01.dnscry.pt'
   - '+.loadlow.me'
+  - '+.local.sufly.top'
   - '+.logs.danamas.net'
   - '+.lomoff.spb.ru'
   - '+.lon01.dnscry.pt'
@@ -3096,7 +3094,6 @@ payload:
   - '+.ricko.is'
   - '+.riga91197.mooo.com'
   - '+.rini.id.vn'
-  - '+.rix01.dnscry.pt'
   - '+.rjaldorau.com'
   - '+.rmdns26.co.uk'
   - '+.ro-bu.foxyfy.net'
