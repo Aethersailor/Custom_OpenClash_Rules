@@ -17,7 +17,7 @@ proxy-providers:
     path: ./proxy_provider/provider1.yaml
     proxy: DIRECT  # 下载订阅时使用的策略
     # 在 Provider 层统一排除公告、流量、到期等非节点条目，避免各策略组重复配置
-    filter: "^(?!.*(DIRECT|直接连接|群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author|Traffic|GB|Expire)).*$"
+    filter: '^(?!.*(DIRECT|直接连接|群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USED?(?![a-zA-Z])|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author|Traffic|\d\s*(?i:GB)(?=\s*(?:$|[/|:：,，]))|Expire)).*$'
     header:  # 可选：自定义 HTTP 请求头
     health-check:
       enable: true
@@ -54,10 +54,13 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "♻️ 自动选择"
     type: url-test
+    empty-fallback: REJECT
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -83,6 +86,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎧 Discord"
@@ -105,6 +110,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📞 Talkatone"
@@ -127,6 +134,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📹 Zoom"
@@ -173,6 +182,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🌐 社交媒体"
@@ -195,6 +206,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🚀 GitHub"
@@ -309,6 +322,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 Copilot"
@@ -331,6 +346,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 Claude"
@@ -353,6 +370,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 Gemini"
@@ -375,6 +394,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 Grok"
@@ -397,6 +418,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 国外AI服务"
@@ -419,6 +442,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🤖 国内AI服务"
@@ -465,6 +490,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📹 YouTube"
@@ -487,6 +514,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 Netflix"
@@ -509,6 +538,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 DisneyPlus"
@@ -531,6 +562,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 HBO"
@@ -553,6 +586,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 PrimeVideo"
@@ -575,6 +610,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 AppleTV+"
@@ -597,6 +634,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎥 Emby"
@@ -619,6 +658,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🎻 Spotify"
@@ -641,6 +682,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📺 Bahamut"
@@ -672,6 +715,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📰 新闻资讯"
@@ -694,6 +739,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🛒 国外电商"
@@ -716,6 +763,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🪙 加密货币"
@@ -738,6 +787,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "📢 谷歌FCM"
@@ -783,6 +834,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🍎 苹果服务"
@@ -1013,6 +1066,8 @@ proxy-groups:
       - "🏠 家宽节点"
       - "🐢 低倍率节点"
       - "♻️ 自动选择"
+    use:
+      - provider1
     url: https://www.gstatic.com/generate_204
     interval: 300
   - name: "🔀 非标端口"
@@ -1024,7 +1079,8 @@ proxy-groups:
       - "🎯 全球直连"
   - name: "🇭🇰 香港节点"
     type: url-test
-    filter: '(?i)(🇭🇰|港|\bHK(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|hk|Hong Kong|HongKong|hongkong|HONG KONG|HONGKONG|深港|HKG|九龙|Kowloon|新界|沙田|荃湾|葵涌)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇭🇰|港|Hong ?Kong|九龙|Kowloon|新界|沙田|荃湾|葵涌|(?<![a-z])(?:HK|HKG)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1032,7 +1088,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇺🇸 美国节点"
     type: url-test
-    filter: '(?i)(🇺🇸|美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|纽约|纽纽|亚特兰大|迈阿密|华盛顿|\bUS(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|United States|UnitedStates|UNITED STATES|USA|America|AMERICA|JFK|EWR|IAD|ATL|ORD|MIA|NYC|LAX|SFO|SEA|DFW|SJC)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇺🇸|美|波特兰|达拉斯|俄勒冈|俄勒岡|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|纽约|纽纽|亚特兰大|迈阿密|华盛顿|United ?States|America|(?<![a-z])(?:US|USA|JFK|EWR|IAD|ATL|ORD|MIA|NYC|LAX|SFO|SEA|DFW|SJC)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1040,7 +1097,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇯🇵 日本节点"
     type: url-test
-    filter: '(?i)(🇯🇵|日本|川日|东京|大阪|泉日|埼玉|沪日|深日|(?<!尼|-)日|\bJP(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Japan|JAPAN|JPN|NRT|HND|KIX|TYO|OSA|关西|Kansai|KANSAI)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇯🇵|日本|川日|东京|大阪|泉日|埼玉|沪日|深日|(?<!尼|-)日|Japan|关西|Kansai|(?<![a-z])(?:JP|JPN|NRT|HND|KIX|TYO|OSA)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1048,7 +1106,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇸🇬 新加坡节点"
     type: url-test
-    filter: '(?i)(🇸🇬|新加坡|坡|狮城|\bSG(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Singapore|SINGAPORE|SIN)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇸🇬|(?<!隆)坡|狮城|Singapore|(?<![a-z])(?:SG|SIN)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1056,7 +1115,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇼🇸 台湾节点"
     type: url-test
-    filter: '(?i)(🇹🇼|🇼🇸|台|新北|彰化|\bTW(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Taiwan|TAIWAN|TWN|TPE|ROC)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇹🇼|🇼🇸|台|臺|新北|彰化|Taiwan|(?<![a-z])(?:TW|TWN|TPE|ROC)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1064,7 +1124,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇰🇷 韩国节点"
     type: url-test
-    filter: '(?i)(🇰🇷|\bKR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Korea|KOREA|KOR|首尔|韩|韓|春川|Chuncheon|ICN)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇰🇷|Korea|首尔|韩|韓|春川|Chuncheon|(?<![a-z])(?:KR|KOR|ICN)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1072,7 +1133,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇨🇦 加拿大节点"
     type: url-test
-    filter: '(?i)(🇨🇦|加拿大|\bCA(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Canada|CANADA|CAN|渥太华|温哥华|卡尔加里|蒙特利尔|Montreal|YVR|YYZ|YUL)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇨🇦|加拿大|Canada|渥太华|温哥华|卡尔加里|蒙特利尔|Montreal|(?<![a-z])(?:CA|CAN|YVR|YYZ|YUL)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1080,7 +1142,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇬🇧 英国节点"
     type: url-test
-    filter: '(?i)(🇬🇧|英国|Britain|United Kingdom|UNITED KINGDOM|England|伦敦|曼彻斯特|Manchester|\bUK(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|GBR|LHR|MAN)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇬🇧|英国|Britain|United Kingdom|England|London|伦敦|曼彻斯特|Manchester|(?<![a-z])(?:UK|GBR|LHR|MAN)(?![a-z])|(?<![a-z0-9])(?<!\d )GB(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1088,7 +1151,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇫🇷 法国节点"
     type: url-test
-    filter: '(?i)(🇫🇷|法国|\bFR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|France|FRANCE|FRA|巴黎|马赛|Marseille|CDG|MRS)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇫🇷|法国|France|巴黎|马赛|Marseille|(?<![a-z])(?:FR|CDG|MRS)(?![a-z])|^(?!.*(?:🇩🇪|德国|Germany|Frankfurt|法兰克福|(?<![a-z])(?:DE|DEU)(?![a-z]))).*(?<![a-z])(?:FRA)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1096,7 +1160,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇩🇪 德国节点"
     type: url-test
-    filter: '(?i)(🇩🇪|德国|Germany|GERMANY|\bDE(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|DEU|柏林|法兰克福|慕尼黑|Munich|MUC)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇩🇪|德国|Germany|柏林|法兰克福|Frankfurt|慕尼黑|Munich|(?<![a-z])(?:DE|DEU|MUC)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1104,7 +1169,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇳🇱 荷兰节点"
     type: url-test
-    filter: '(?i)(🇳🇱|荷兰|Netherlands|NETHERLANDS|\bNL(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|NLD|阿姆斯特丹|AMS)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇳🇱|荷兰|Netherlands|阿姆斯特丹|(?<![a-z])(?:NL|NLD|AMS)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1112,7 +1178,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇹🇷 土耳其节点"
     type: url-test
-    filter: '(?i)(🇹🇷|土耳其|Turkey|TURKEY|Türkiye|\bTR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|TUR|IST|ANK)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇹🇷|土耳其|Turkey|Türkiye|(?<![a-z])(?:TR|TUR|IST|ANK)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1120,7 +1187,8 @@ proxy-groups:
     tolerance: 50
   - name: "🇷🇺 俄罗斯节点"
     type: url-test
-    filter: '(?i)(🇷🇺|(?<!白)俄罗斯|(?<!白)俄|莫斯科|圣彼得堡|新西伯利亚|海参崴|符拉迪沃斯托克|哈巴罗夫斯克|伯力|\bRU(?:[-_ ]?\d+)?\b|Russia)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:🇷🇺|(?<!白)俄(?!勒[冈岡])|莫斯科|圣彼得堡|新西伯利亚|海参崴|符拉迪沃斯托克|哈巴罗夫斯克|伯力|Russia|(?<![a-z])(?:RU)(?![a-z]))'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1128,7 +1196,8 @@ proxy-groups:
     tolerance: 50
   - name: "🌐 其他地区"
     type: url-test
-    filter: '(?i)(^(?!.*(港|\bHK(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|hk|Hong Kong|HongKong|hongkong|HONG KONG|HONGKONG|深港|HKG|🇭🇰|九龙|Kowloon|新界|沙田|荃湾|葵涌|美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|纽约|纽纽|亚特兰大|迈阿密|华盛顿|\bUS(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|United States|UnitedStates|UNITED STATES|USA|America|AMERICA|JFK|EWR|IAD|ATL|ORD|MIA|NYC|LAX|SFO|SEA|DFW|SJC|🇺🇸|日本|川日|东京|大阪|泉日|埼玉|沪日|深日|(?<!尼|-)日|\bJP(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Japan|JAPAN|JPN|NRT|HND|KIX|TYO|OSA|🇯🇵|关西|Kansai|KANSAI|新加坡|坡|狮城|\bSG(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Singapore|SINGAPORE|SIN|🇸🇬|台|新北|彰化|\bTW(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Taiwan|TAIWAN|TWN|TPE|ROC|🇹🇼|\bKR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Korea|KOREA|KOR|首尔|韩|韓|春川|Chuncheon|ICN|🇰🇷|加拿大|\bCA(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|Canada|CANADA|CAN|渥太华|温哥华|卡尔加里|蒙特利尔|Montreal|YVR|YYZ|YUL|🇨🇦|英国|Britain|United Kingdom|UNITED KINGDOM|England|伦敦|曼彻斯特|Manchester|\bUK(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|GBR|LHR|MAN|🇬🇧|法国|\bFR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|France|FRANCE|FRA|巴黎|马赛|Marseille|CDG|MRS|🇫🇷|德国|Germany|GERMANY|\bDE(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|DEU|柏林|法兰克福|慕尼黑|Munich|MUC|🇩🇪|荷兰|Netherlands|NETHERLANDS|\bNL(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|NLD|阿姆斯特丹|AMS|🇳🇱|土耳其|Turkey|TURKEY|Türkiye|\bTR(?:[-_ ]?\d+(?:[-_ ]?[A-Za-z]{2,})?)?\b|TUR|IST|ANK|🇹🇷|🇷🇺|(?<!白)俄罗斯|(?<!白)俄|莫斯科|圣彼得堡|新西伯利亚|海参崴|符拉迪沃斯托克|哈巴罗夫斯克|伯力|\bRU(?:[-_ ]?\d+)?\b|Russia|家宽|家庭宽带|住宅|Residential|低倍率|低倍|(?<![\d\.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)).*)'
+    empty-fallback: REJECT
+    filter: '(?i)^(?!.*(?:🇭🇰|港|Hong ?Kong|九龙|Kowloon|新界|沙田|荃湾|葵涌|(?<![a-z])(?:HK|HKG)(?![a-z])|🇺🇸|美|波特兰|达拉斯|俄勒冈|俄勒岡|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|纽约|纽纽|亚特兰大|迈阿密|华盛顿|United ?States|America|(?<![a-z])(?:US|USA|JFK|EWR|IAD|ATL|ORD|MIA|NYC|LAX|SFO|SEA|DFW|SJC)(?![a-z])|🇯🇵|日本|川日|东京|大阪|泉日|埼玉|沪日|深日|(?<!尼|-)日|Japan|关西|Kansai|(?<![a-z])(?:JP|JPN|NRT|HND|KIX|TYO|OSA)(?![a-z])|🇸🇬|(?<!隆)坡|狮城|Singapore|(?<![a-z])(?:SG|SIN)(?![a-z])|🇹🇼|🇼🇸|台|臺|新北|彰化|Taiwan|(?<![a-z])(?:TW|TWN|TPE|ROC)(?![a-z])|🇰🇷|Korea|首尔|韩|韓|春川|Chuncheon|(?<![a-z])(?:KR|KOR|ICN)(?![a-z])|🇨🇦|加拿大|Canada|渥太华|温哥华|卡尔加里|蒙特利尔|Montreal|(?<![a-z])(?:CA|CAN|YVR|YYZ|YUL)(?![a-z])|🇬🇧|英国|Britain|United Kingdom|England|London|伦敦|曼彻斯特|Manchester|(?<![a-z])(?:UK|GBR|LHR|MAN)(?![a-z])|(?<![a-z0-9])(?<!\d )GB(?![a-z])|🇫🇷|法国|France|巴黎|马赛|Marseille|(?<![a-z])(?:FR|CDG|MRS)(?![a-z])|^(?!.*(?:🇩🇪|德国|Germany|Frankfurt|法兰克福|(?<![a-z])(?:DE|DEU)(?![a-z]))).*(?<![a-z])(?:FRA)(?![a-z])|🇩🇪|德国|Germany|柏林|法兰克福|Frankfurt|慕尼黑|Munich|(?<![a-z])(?:DE|DEU|MUC)(?![a-z])|🇳🇱|荷兰|Netherlands|阿姆斯特丹|(?<![a-z])(?:NL|NLD|AMS)(?![a-z])|🇹🇷|土耳其|Turkey|Türkiye|(?<![a-z])(?:TR|TUR|IST|ANK)(?![a-z])|🇷🇺|(?<!白)俄(?!勒[冈岡])|莫斯科|圣彼得堡|新西伯利亚|海参崴|符拉迪沃斯托克|哈巴罗夫斯克|伯力|Russia|(?<![a-z])(?:RU)(?![a-z])|家宽|家庭宽带|住宅|Residential|低倍|(?<![\d.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)).*$'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1136,7 +1205,8 @@ proxy-groups:
     tolerance: 50
   - name: "🏠 家宽节点"
     type: url-test
-    filter: '(?i)(家宽|家庭宽带|住宅|Residential)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:家宽|家庭宽带|住宅|Residential)'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1144,7 +1214,8 @@ proxy-groups:
     tolerance: 50
   - name: "🐢 低倍率节点"
     type: url-test
-    filter: '(?i)(低倍率|低倍|(?<![\d\.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)'
+    empty-fallback: REJECT
+    filter: '(?i)(?:低倍|(?<![\d.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)'
     use:
       - provider1
     url: https://www.gstatic.com/generate_204
@@ -1159,7 +1230,7 @@ proxy-groups:
 
 # ==================== 规则提供者 Rule Providers ====================
 # Domain/IP 规则优先使用 MRS；包含端口等复合规则时使用 Classical YAML。
-# 所有远程规则提供者统一按 28800 秒（8 小时）更新。
+# Custom_Direct_Domain 每 30 分钟更新，其余规则集每 8 小时更新。
 rule-providers:
   Nonstandard_Port_Direct:
     behavior: classical
@@ -1254,6 +1325,7 @@ rules:
   - "GEOSITE,youtube,📹 YouTube"
   - "GEOSITE,apple-tvplus,🎥 AppleTV+"
   - "GEOSITE,apple,🍎 苹果服务"
+  - "GEOSITE,category-games,🎮 游戏平台"
   - "GEOSITE,microsoft,Ⓜ️ 微软服务"
   - "GEOSITE,googlefcm,📢 谷歌FCM"
   - "GEOSITE,google,🇬 谷歌服务"
@@ -1265,7 +1337,6 @@ rules:
   - "GEOSITE,category-emby,🎥 Emby"
   - "GEOSITE,spotify,🎻 Spotify"
   - "GEOSITE,bahamut,📺 Bahamut"
-  - "GEOSITE,category-games,🎮 游戏平台"
   - "GEOSITE,category-media,📰 新闻资讯"
   - "GEOSITE,category-entertainment,🌎 国外媒体"
   - "GEOSITE,category-pt,⏬ PT站点"

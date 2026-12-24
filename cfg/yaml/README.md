@@ -98,17 +98,23 @@
 > [!WARNING]
 > `fallback` 只验证健康检查地址的连通性，不能判断流媒体、AI 或其他服务的地区解锁能力。
 
+地区组没有匹配节点时，支持 `empty-fallback` 的 Mihomo 会拒绝通过该空组的连接，避免意外直连。若手动选择了空组，请改选有节点的地区或「自动选择」。明确列出「全球直连」的策略组仍可使用直连。
+
+故障转移组按列出的顺序选择可用出口。标准版、轻量版、重度版和自建版本中，不含直连选项的故障转移组在地区组和「自动选择」之后保留订阅节点，供启动时地区组尚未完成检测或检测失败时使用。
+
 <a id="selfhosted-fallback"></a>
 
 <a id="‍️-自建节点--机场后备"></a>
 
 ## 🏴‍☠️ 自建节点优先、订阅节点后备
 
+两个自建版本中的 Steam 默认跟随「故障转移」，自建节点不可用时可切换至订阅节点。仍可在 Steam 组手动指定出口。已匹配下载直连规则的流量不经过该组。
+
 <a id="手工节点版"></a>
 
 ### 手动节点版
 
-`Custom_Clash_Selfhosted_Manual_Fallback.yaml` 预留 VLESS + REALITY + Vision 节点示例。使用前必须替换 `server`、`port`、`uuid`、`servername`、`public-key` 和 `short-id`，或用其他 Mihomo 支持的协议节点定义替换整个示例。
+`Custom_Clash_Selfhosted_Manual_Fallback.yaml` 预留 VLESS + REALITY + Vision 节点示例。使用前必须替换 `server`、`port`、`uuid`、`servername`、`public-key` 和 `short-id`，或用其他 Mihomo 支持的协议节点定义替换整个示例。如果修改了节点的 `name`，请同步更新「🏴‍☠️ 自建节点」组的 `proxies` 列表。
 
 该版本没有对应的通用远程覆写模块，因为不同节点协议和字段差异较大，且敏感参数不适合通过一组通用变量统一映射。
 
