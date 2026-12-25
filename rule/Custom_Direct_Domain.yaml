@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1595
+# TOTAL: 1596
 
 payload:
   - '+.00333118.com'
@@ -689,6 +689,7 @@ payload:
   - '+.infistar.cc'
   - '+.initaq.com'
   - '+.inmobicdn.net'
+  - '+.inout.top'
   - '+.inte.net'
   - '+.ioapk.com'
   - '+.iosgujian.com'

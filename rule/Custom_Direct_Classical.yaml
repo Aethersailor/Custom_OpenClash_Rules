@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1798
+# TOTAL: 1799
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -786,6 +786,7 @@ payload:
   - DOMAIN-SUFFIX,infistar.cc
   - DOMAIN-SUFFIX,initaq.com
   - DOMAIN-SUFFIX,inmobicdn.net
+  - DOMAIN-SUFFIX,inout.top
   - DOMAIN-SUFFIX,inte.net
   - DOMAIN-SUFFIX,ioapk.com
   - DOMAIN-SUFFIX,iosgujian.com
