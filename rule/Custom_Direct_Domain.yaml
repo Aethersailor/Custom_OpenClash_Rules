@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1612
+# TOTAL: 1613
 
 payload:
   - '+.00333118.com'
@@ -814,6 +814,7 @@ payload:
   - '+.liangyuji.com'
   - '+.libtv.com'
   - '+.lightmake.site'
+  - '+.likun.im'
   - '+.limaogushi.com'
   - '+.linka2a.net'
   - '+.linkcircle.net'
