@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1602
+# TOTAL: 1605
 
 payload:
   - '+.00333118.com'
@@ -63,6 +63,7 @@ payload:
   - '+.44nc.com'
   - '+.477zw3.com'
   - '+.4942.cc'
+  - '+.4ae8xsq18s.com'
   - '+.4kgj.com'
   - '+.4kzn.cc'
   - '+.4xiaoshuo.org'
@@ -481,6 +482,7 @@ payload:
   - '+.fzwqq.com'
   - '+.g74.com'
   - '+.g7c3wqc.cc'
+  - '+.g7w02h305n.com'
   - '+.gacicv.com'
   - '+.gaishitongshu.com'
   - '+.game.maj-soul.com'
@@ -974,6 +976,7 @@ payload:
   - '+.ottiptv.cc'
   - '+.ourom.top'
   - '+.ourschool.cc'
+  - '+.owpey1jjvm.com'
   - '+.p01.epsonconnect.com'
   - '+.packertec.com'
   - '+.paijitang.com'
