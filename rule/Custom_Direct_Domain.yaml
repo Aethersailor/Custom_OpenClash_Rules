@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1608
+# TOTAL: 1609
 
 payload:
   - '+.00333118.com'
@@ -419,6 +419,7 @@ payload:
   - '+.epark.cc'
   - '+.epg.aptv.app'
   - '+.epg.v1.mk'
+  - '+.eprintsw.com'
   - '+.erocraft.com'
   - '+.et0731.com'
   - '+.everdrawing.com'
