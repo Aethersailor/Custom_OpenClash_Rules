@@ -11,6 +11,6 @@
     "undici": "7.30.1"
   },
   "devDependencies": {
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   }
 }
