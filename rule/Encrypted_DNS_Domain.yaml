@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3573
+# TOTAL: 3570
 
 payload:
   - '+.003153.xyz'
@@ -1705,7 +1705,6 @@ payload:
   - '+.dns.usualposts.xyz'
   - '+.dns.vaguthu.mv'
   - '+.dns.vaioswolke.xyz'
-  - '+.dns.valbatos.pro.vn'
   - '+.dns.valconnect.ru'
   - '+.dns.vancrafter.click'
   - '+.dns.vault81.de'
@@ -1848,7 +1847,6 @@ payload:
   - '+.dns2.anuar.me'
   - '+.dns2.bortus.io'
   - '+.dns2.cbio.top'
-  - '+.dns2.cybrespace.net'
   - '+.dns2.digitale-gesellschaft.ch'
   - '+.dns2.fawz.de'
   - '+.dns2.feear.se'
@@ -2062,6 +2060,7 @@ payload:
   - '+.doh.niyawe.de'
   - '+.doh.northeu.pi-dns.com'
   - '+.doh.ntu.ssooss.win'
+  - '+.doh.nudns.com'
   - '+.doh.nukys.ca'
   - '+.doh.oco-lae.my.id'
   - '+.doh.onedns.net'
@@ -2118,6 +2117,7 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
+  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2189,7 +2189,6 @@ payload:
   - '+.duyyen.tk'
   - '+.dvgarm.com'
   - '+.dyne.org'
-  - '+.e23a.mooo.com'
   - '+.e5v4.duckdns.org'
   - '+.ea-dns.rubyfish.cn'
   - '+.easyhandshake.com'
@@ -2255,7 +2254,6 @@ payload:
   - '+.filya.vpn.i81.ru'
   - '+.fin1.avalika.pro'
   - '+.flat.loisy.it'
-  - '+.fnt01.dnscry.pt'
   - '+.forzalaquila.servebeer.com'
   - '+.fr.dalockd.net'
   - '+.fr1.dnswarden.com'
@@ -2638,7 +2636,6 @@ payload:
   - '+.lion.dns.qwer.pw'
   - '+.lion.yazilimatolye.com'
   - '+.lis01.dnscry.pt'
-  - '+.lis02.dnscry.pt'
   - '+.lite.xdp.es'
   - '+.llk01.dnscry.pt'
   - '+.loadlow.me'
@@ -2710,7 +2707,6 @@ payload:
   - '+.mikatos.de'
   - '+.mikewaddick.com'
   - '+.mikrobill.dns-cloud.net'
-  - '+.mil01.dnscry.pt'
   - '+.mimir.magicaobscura.de'
   - '+.minilla.store'
   - '+.mipelinusa.ddns.net'
@@ -3002,6 +2998,7 @@ payload:
   - '+.pub.am.dns24.online'
   - '+.pub.hsuan.ink'
   - '+.public-dns.yusaku.uk'
+  - '+.public.deepdns.net'
   - '+.publicdnsserver.com'
   - '+.punono.duckdns.org'
   - '+.puredns.org'
