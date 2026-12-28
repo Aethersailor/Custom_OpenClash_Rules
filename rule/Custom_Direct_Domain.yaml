@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1619
+# TOTAL: 1620
 
 payload:
   - '+.00333118.com'
@@ -1340,6 +1340,7 @@ payload:
   - '+.wuhanjijin.com'
   - '+.wwwh.eu.org'
   - '+.wwwwqq.com'
+  - '+.wx-gascloud.com'
   - '+.wxdw.top'
   - '+.wyswgb.com'
   - '+.x-gpu.com'
