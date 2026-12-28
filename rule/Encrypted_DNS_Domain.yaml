@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3570
+# TOTAL: 3566
 
 payload:
   - '+.003153.xyz'
@@ -759,7 +759,6 @@ payload:
   - '+.de.dolbankoinc.lol'
   - '+.de51.tcpdoor.net'
   - '+.dedidl.com'
-  - '+.deep-henchman-excuse.cfd'
   - '+.deflectordns.com'
   - '+.dehb.ru'
   - '+.delgombe.be'
@@ -2117,7 +2116,6 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
-  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2339,7 +2337,6 @@ payload:
   - '+.h4g3z1-doh.web.app'
   - '+.ha.o51r15.com'
   - '+.hades001.spv.gg'
-  - '+.haf01.dnscry.pt'
   - '+.han01.dnscry.pt'
   - '+.hanniel.tech'
   - '+.hashemis1.duckdns.org'
@@ -3313,7 +3310,6 @@ payload:
   - '+.truta.org'
   - '+.trytackle.ddns.net'
   - '+.ts-dns.homeip.net'
-  - '+.tsm01.dnscry.pt'
   - '+.tsr01.dnscry.pt'
   - '+.ttag.dns.nomu.pw'
   - '+.tuandns.duckdns.org'
