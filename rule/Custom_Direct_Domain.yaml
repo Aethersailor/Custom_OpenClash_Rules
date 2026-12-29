@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1626
+# TOTAL: 1627
 
 payload:
   - '+.00333118.com'
@@ -161,6 +161,7 @@ payload:
   - '+.aigodlike.com'
   - '+.aimes-soft.com'
   - '+.ainfinit.com'
+  - '+.ainomam.com'
   - '+.aisnogames.com'
   - '+.aistudio-app.com'
   - '+.aitongqian.com'
