@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3566
+# TOTAL: 3565
 
 payload:
   - '+.003153.xyz'
@@ -2116,6 +2116,7 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
+  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2622,7 +2623,6 @@ payload:
   - '+.lelux.fi'
   - '+.lena.vpn.i81.ru'
   - '+.leochen-dns.ddns.net'
-  - '+.lesuo.top'
   - '+.lewsha.lol'
   - '+.lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr'
   - '+.lifeisa.live'
@@ -3488,7 +3488,6 @@ payload:
   - '+.xbcpb668.com'
   - '+.xbox-dns.ru'
   - '+.xenergy.cc'
-  - '+.xholgm.top'
   - '+.xiaoxie.pro'
   - '+.xiaoxinhui.cn'
   - '+.xie.ke'

@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 2363
+# TOTAL: 2365
 
 payload:
   - IP-CIDR,1.0.0.1/32,no-resolve
@@ -33,7 +33,7 @@ payload:
   - IP-CIDR,101.3.132.36/32,no-resolve
   - IP-CIDR,101.34.229.193/32,no-resolve
   - IP-CIDR,101.6.6.6/32,no-resolve
-  - IP-CIDR,102.113.195.174/32,no-resolve
+  - IP-CIDR,102.113.192.9/32,no-resolve
   - IP-CIDR,102.202.192.108/32,no-resolve
   - IP-CIDR,102.216.79.237/32,no-resolve
   - IP-CIDR,103.1.184.110/32,no-resolve
@@ -149,7 +149,6 @@ payload:
   - IP-CIDR,107.182.173.83/32,no-resolve
   - IP-CIDR,108.175.15.215/32,no-resolve
   - IP-CIDR,108.61.208.139/32,no-resolve
-  - IP-CIDR,108.61.82.9/32,no-resolve
   - IP-CIDR,109.120.234.84/32,no-resolve
   - IP-CIDR,109.173.166.191/32,no-resolve
   - IP-CIDR,109.205.183.11/32,no-resolve
@@ -158,8 +157,8 @@ payload:
   - IP-CIDR,109.234.34.80/32,no-resolve
   - IP-CIDR,109.236.119.2/32,no-resolve
   - IP-CIDR,109.236.120.2/32,no-resolve
-  - IP-CIDR,109.250.197.181/32,no-resolve
-  - IP-CIDR,109.250.205.229/32,no-resolve
+  - IP-CIDR,109.250.197.254/32,no-resolve
+  - IP-CIDR,109.250.205.162/32,no-resolve
   - IP-CIDR,109.70.74.38/32,no-resolve
   - IP-CIDR,109.70.74.68/32,no-resolve
   - IP-CIDR,109.74.205.250/32,no-resolve
@@ -210,6 +209,8 @@ payload:
   - IP-CIDR,123.121.231.127/32,no-resolve
   - IP-CIDR,123.184.198.22/32,no-resolve
   - IP-CIDR,123.207.116.149/32,no-resolve
+  - IP-CIDR,124.120.156.12/32,no-resolve
+  - IP-CIDR,124.154.100.122/32,no-resolve
   - IP-CIDR,124.70.37.233/32,no-resolve
   - IP-CIDR,124.71.88.152/32,no-resolve
   - IP-CIDR,128.127.104.108/32,no-resolve
@@ -250,10 +251,6 @@ payload:
   - IP-CIDR,13.211.90.38/32,no-resolve
   - IP-CIDR,13.223.25.84/32,no-resolve
   - IP-CIDR,13.223.33.183/32,no-resolve
-  - IP-CIDR,13.225.47.11/32,no-resolve
-  - IP-CIDR,13.225.47.121/32,no-resolve
-  - IP-CIDR,13.225.47.49/32,no-resolve
-  - IP-CIDR,13.225.47.56/32,no-resolve
   - IP-CIDR,13.235.53.70/32,no-resolve
   - IP-CIDR,13.56.167.193/32,no-resolve
   - IP-CIDR,13.58.66.88/32,no-resolve
@@ -413,7 +410,6 @@ payload:
   - IP-CIDR,144.79.161.88/32,no-resolve
   - IP-CIDR,144.79.161.89/32,no-resolve
   - IP-CIDR,144.91.81.1/32,no-resolve
-  - IP-CIDR,145.223.124.50/32,no-resolve
   - IP-CIDR,145.239.87.80/32,no-resolve
   - IP-CIDR,145.79.186.78/32,no-resolve
   - IP-CIDR,146.112.41.2/32,no-resolve
@@ -459,7 +455,7 @@ payload:
   - IP-CIDR,147.78.178.173/32,no-resolve
   - IP-CIDR,147.78.178.174/32,no-resolve
   - IP-CIDR,147.78.66.155/32,no-resolve
-  - IP-CIDR,147.79.72.42/32,no-resolve
+  - IP-CIDR,147.79.120.213/32,no-resolve
   - IP-CIDR,148.135.55.114/32,no-resolve
   - IP-CIDR,149.112.112.10/32,no-resolve
   - IP-CIDR,149.112.112.11/32,no-resolve
@@ -489,6 +485,7 @@ payload:
   - IP-CIDR,15.197.238.60/32,no-resolve
   - IP-CIDR,15.204.209.29/32,no-resolve
   - IP-CIDR,15.204.227.22/32,no-resolve
+  - IP-CIDR,15.233.21.166/32,no-resolve
   - IP-CIDR,15.235.206.224/32,no-resolve
   - IP-CIDR,150.107.200.31/32,no-resolve
   - IP-CIDR,150.136.138.221/32,no-resolve
@@ -497,7 +494,7 @@ payload:
   - IP-CIDR,150.230.203.199/32,no-resolve
   - IP-CIDR,150.230.35.93/32,no-resolve
   - IP-CIDR,150.230.38.109/32,no-resolve
-  - IP-CIDR,151.101.163.52/32,no-resolve
+  - IP-CIDR,151.101.23.52/32,no-resolve
   - IP-CIDR,151.115.80.165/32,no-resolve
   - IP-CIDR,151.123.5.116/32,no-resolve
   - IP-CIDR,151.145.200.30/32,no-resolve
@@ -602,14 +599,12 @@ payload:
   - IP-CIDR,160.16.137.21/32,no-resolve
   - IP-CIDR,160.16.208.173/32,no-resolve
   - IP-CIDR,160.191.182.216/32,no-resolve
-  - IP-CIDR,160.202.238.204/32,no-resolve
   - IP-CIDR,160.22.78.61/32,no-resolve
   - IP-CIDR,160.250.187.189/32,no-resolve
   - IP-CIDR,160.250.95.28/32,no-resolve
   - IP-CIDR,160.251.143.197/32,no-resolve
   - IP-CIDR,160.251.168.25/32,no-resolve
   - IP-CIDR,160.251.214.172/32,no-resolve
-  - IP-CIDR,160.251.64.80/32,no-resolve
   - IP-CIDR,161.118.136.177/32,no-resolve
   - IP-CIDR,161.118.145.178/32,no-resolve
   - IP-CIDR,161.118.148.209/32,no-resolve
@@ -795,7 +790,6 @@ payload:
   - IP-CIDR,170.39.224.134/32,no-resolve
   - IP-CIDR,170.39.225.135/32,no-resolve
   - IP-CIDR,170.39.227.247/32,no-resolve
-  - IP-CIDR,171.96.37.134/32,no-resolve
   - IP-CIDR,172.104.175.59/32,no-resolve
   - IP-CIDR,172.104.206.174/32,no-resolve
   - IP-CIDR,172.104.92.233/32,no-resolve
@@ -833,7 +827,7 @@ payload:
   - IP-CIDR,176.123.163.193/32,no-resolve
   - IP-CIDR,176.123.4.231/32,no-resolve
   - IP-CIDR,176.124.207.144/32,no-resolve
-  - IP-CIDR,176.183.155.201/32,no-resolve
+  - IP-CIDR,176.183.146.91/32,no-resolve
   - IP-CIDR,176.240.93.158/32,no-resolve
   - IP-CIDR,176.9.1.117/32,no-resolve
   - IP-CIDR,176.9.242.147/32,no-resolve
@@ -876,11 +870,13 @@ payload:
   - IP-CIDR,179.254.134.187/32,no-resolve
   - IP-CIDR,179.61.223.47/32,no-resolve
   - IP-CIDR,18.136.178.243/32,no-resolve
+  - IP-CIDR,18.161.6.109/32,no-resolve
+  - IP-CIDR,18.161.6.76/32,no-resolve
+  - IP-CIDR,18.161.6.8/32,no-resolve
+  - IP-CIDR,18.161.6.84/32,no-resolve
   - IP-CIDR,18.183.171.203/32,no-resolve
   - IP-CIDR,18.200.70.220/32,no-resolve
   - IP-CIDR,18.202.82.211/32,no-resolve
-  - IP-CIDR,18.204.235.85/32,no-resolve
-  - IP-CIDR,18.214.60.201/32,no-resolve
   - IP-CIDR,18.232.199.178/32,no-resolve
   - IP-CIDR,18.234.237.38/32,no-resolve
   - IP-CIDR,18.252.156.1/32,no-resolve
@@ -888,9 +884,8 @@ payload:
   - IP-CIDR,182.40.70.12/32,no-resolve
   - IP-CIDR,182.8.211.222/32,no-resolve
   - IP-CIDR,183.171.200.162/32,no-resolve
-  - IP-CIDR,184.193.211.36/32,no-resolve
+  - IP-CIDR,184.192.12.123/32,no-resolve
   - IP-CIDR,184.196.215.248/32,no-resolve
-  - IP-CIDR,184.197.201.59/32,no-resolve
   - IP-CIDR,185.106.95.78/32,no-resolve
   - IP-CIDR,185.107.80.84/32,no-resolve
   - IP-CIDR,185.111.159.59/32,no-resolve
@@ -908,7 +903,7 @@ payload:
   - IP-CIDR,185.134.196.54/32,no-resolve
   - IP-CIDR,185.134.196.55/32,no-resolve
   - IP-CIDR,185.148.214.146/32,no-resolve
-  - IP-CIDR,185.150.189.29/32,no-resolve
+  - IP-CIDR,185.150.189.124/32,no-resolve
   - IP-CIDR,185.150.99.255/32,no-resolve
   - IP-CIDR,185.156.205.20/32,no-resolve
   - IP-CIDR,185.16.60.194/32,no-resolve
@@ -919,7 +914,6 @@ payload:
   - IP-CIDR,185.183.159.34/32,no-resolve
   - IP-CIDR,185.184.223.150/32,no-resolve
   - IP-CIDR,185.187.153.7/32,no-resolve
-  - IP-CIDR,185.191.229.13/32,no-resolve
   - IP-CIDR,185.192.97.172/32,no-resolve
   - IP-CIDR,185.194.53.22/32,no-resolve
   - IP-CIDR,185.194.94.71/32,no-resolve
@@ -938,7 +932,6 @@ payload:
   - IP-CIDR,185.228.169.9/32,no-resolve
   - IP-CIDR,185.228.232.102/32,no-resolve
   - IP-CIDR,185.231.100.106/32,no-resolve
-  - IP-CIDR,185.231.100.108/32,no-resolve
   - IP-CIDR,185.233.200.156/32,no-resolve
   - IP-CIDR,185.234.98.39/32,no-resolve
   - IP-CIDR,185.236.104.254/32,no-resolve
@@ -952,7 +945,7 @@ payload:
   - IP-CIDR,185.250.250.61/32,no-resolve
   - IP-CIDR,185.250.38.138/32,no-resolve
   - IP-CIDR,185.250.47.72/32,no-resolve
-  - IP-CIDR,185.27.212.163/32,no-resolve
+  - IP-CIDR,185.27.212.164/32,no-resolve
   - IP-CIDR,185.28.85.127/32,no-resolve
   - IP-CIDR,185.37.252.146/32,no-resolve
   - IP-CIDR,185.37.252.147/32,no-resolve
@@ -1188,11 +1181,12 @@ payload:
   - IP-CIDR,209.38.63.194/32,no-resolve
   - IP-CIDR,209.58.147.36/32,no-resolve
   - IP-CIDR,209.97.158.22/32,no-resolve
-  - IP-CIDR,210.165.151.83/32,no-resolve
   - IP-CIDR,210.56.49.108/32,no-resolve
   - IP-CIDR,211.72.225.246/32,no-resolve
   - IP-CIDR,211.75.183.242/32,no-resolve
+  - IP-CIDR,212.102.46.118/32,no-resolve
   - IP-CIDR,212.109.221.20/32,no-resolve
+  - IP-CIDR,212.132.117.52/32,no-resolve
   - IP-CIDR,212.132.127.99/32,no-resolve
   - IP-CIDR,212.18.0.5/32,no-resolve
   - IP-CIDR,212.18.3.5/32,no-resolve
@@ -1219,6 +1213,7 @@ payload:
   - IP-CIDR,213.202.211.221/32,no-resolve
   - IP-CIDR,213.226.127.98/32,no-resolve
   - IP-CIDR,213.227.173.235/32,no-resolve
+  - IP-CIDR,213.239.221.173/32,no-resolve
   - IP-CIDR,213.254.182.13/32,no-resolve
   - IP-CIDR,213.32.25.25/32,no-resolve
   - IP-CIDR,216.108.234.48/32,no-resolve
@@ -1233,8 +1228,8 @@ payload:
   - IP-CIDR,216.250.97.148/32,no-resolve
   - IP-CIDR,216.40.85.182/32,no-resolve
   - IP-CIDR,216.73.159.26/32,no-resolve
-  - IP-CIDR,217.0.43.2/32,no-resolve
-  - IP-CIDR,217.0.43.50/32,no-resolve
+  - IP-CIDR,217.0.43.114/32,no-resolve
+  - IP-CIDR,217.0.43.162/32,no-resolve
   - IP-CIDR,217.138.219.219/32,no-resolve
   - IP-CIDR,217.138.220.243/32,no-resolve
   - IP-CIDR,217.142.225.69/32,no-resolve
@@ -1299,10 +1294,14 @@ payload:
   - IP-CIDR,24.240.146.9/32,no-resolve
   - IP-CIDR,27.74.116.19/32,no-resolve
   - IP-CIDR,3.10.65.124/32,no-resolve
-  - IP-CIDR,3.162.125.115/32,no-resolve
-  - IP-CIDR,3.162.125.117/32,no-resolve
-  - IP-CIDR,3.162.125.16/32,no-resolve
-  - IP-CIDR,3.162.125.2/32,no-resolve
+  - IP-CIDR,3.169.173.119/32,no-resolve
+  - IP-CIDR,3.169.173.46/32,no-resolve
+  - IP-CIDR,3.169.173.7/32,no-resolve
+  - IP-CIDR,3.169.173.91/32,no-resolve
+  - IP-CIDR,3.175.34.24/32,no-resolve
+  - IP-CIDR,3.175.34.3/32,no-resolve
+  - IP-CIDR,3.175.34.41/32,no-resolve
+  - IP-CIDR,3.175.34.70/32,no-resolve
   - IP-CIDR,3.213.253.185/32,no-resolve
   - IP-CIDR,3.216.112.22/32,no-resolve
   - IP-CIDR,3.219.186.205/32,no-resolve
@@ -1322,7 +1321,9 @@ payload:
   - IP-CIDR,31.3.218.72/32,no-resolve
   - IP-CIDR,31.70.73.6/32,no-resolve
   - IP-CIDR,31.97.249.178/32,no-resolve
+  - IP-CIDR,32.193.220.76/32,no-resolve
   - IP-CIDR,32.193.54.101/32,no-resolve
+  - IP-CIDR,32.194.214.247/32,no-resolve
   - IP-CIDR,32.236.96.217/32,no-resolve
   - IP-CIDR,34.118.58.32/32,no-resolve
   - IP-CIDR,34.127.47.108/32,no-resolve
@@ -1332,15 +1333,12 @@ payload:
   - IP-CIDR,34.171.234.178/32,no-resolve
   - IP-CIDR,34.199.165.1/32,no-resolve
   - IP-CIDR,34.225.79.75/32,no-resolve
-  - IP-CIDR,34.232.250.62/32,no-resolve
   - IP-CIDR,34.54.225.106/32,no-resolve
   - IP-CIDR,34.75.0.190/32,no-resolve
   - IP-CIDR,34.80.137.209/32,no-resolve
   - IP-CIDR,34.85.128.249/32,no-resolve
-  - IP-CIDR,35.173.156.71/32,no-resolve
   - IP-CIDR,35.192.98.208/32,no-resolve
   - IP-CIDR,35.196.13.223/32,no-resolve
-  - IP-CIDR,35.206.240.111/32,no-resolve
   - IP-CIDR,35.208.82.66/32,no-resolve
   - IP-CIDR,35.209.32.82/32,no-resolve
   - IP-CIDR,35.212.141.74/32,no-resolve
@@ -1392,7 +1390,6 @@ payload:
   - IP-CIDR,37.59.122.154/32,no-resolve
   - IP-CIDR,38.107.232.115/32,no-resolve
   - IP-CIDR,38.107.237.45/32,no-resolve
-  - IP-CIDR,38.142.94.218/32,no-resolve
   - IP-CIDR,38.244.0.144/32,no-resolve
   - IP-CIDR,38.47.180.115/32,no-resolve
   - IP-CIDR,38.55.119.180/32,no-resolve
@@ -1468,6 +1465,7 @@ payload:
   - IP-CIDR,45.249.91.150/32,no-resolve
   - IP-CIDR,45.252.250.229/32,no-resolve
   - IP-CIDR,45.32.207.148/32,no-resolve
+  - IP-CIDR,45.32.75.24/32,no-resolve
   - IP-CIDR,45.32.82.119/32,no-resolve
   - IP-CIDR,45.32.86.63/32,no-resolve
   - IP-CIDR,45.33.113.218/32,no-resolve
@@ -1543,8 +1541,10 @@ payload:
   - IP-CIDR,46.36.36.172/32,no-resolve
   - IP-CIDR,46.38.231.33/32,no-resolve
   - IP-CIDR,46.38.234.60/32,no-resolve
+  - IP-CIDR,46.4.112.109/32,no-resolve
   - IP-CIDR,46.4.94.249/32,no-resolve
   - IP-CIDR,46.51.245.98/32,no-resolve
+  - IP-CIDR,47.100.30.152/32,no-resolve
   - IP-CIDR,47.100.62.161/32,no-resolve
   - IP-CIDR,47.107.121.125/32,no-resolve
   - IP-CIDR,47.108.0.63/32,no-resolve
@@ -1612,7 +1612,6 @@ payload:
   - IP-CIDR,51.107.217.202/32,no-resolve
   - IP-CIDR,51.15.122.250/32,no-resolve
   - IP-CIDR,51.15.136.70/32,no-resolve
-  - IP-CIDR,51.15.220.253/32,no-resolve
   - IP-CIDR,51.158.147.92/32,no-resolve
   - IP-CIDR,51.158.64.164/32,no-resolve
   - IP-CIDR,51.158.99.7/32,no-resolve
@@ -1621,7 +1620,6 @@ payload:
   - IP-CIDR,51.159.173.166/32,no-resolve
   - IP-CIDR,51.159.35.205/32,no-resolve
   - IP-CIDR,51.159.67.129/32,no-resolve
-  - IP-CIDR,51.161.115.44/32,no-resolve
   - IP-CIDR,51.170.37.30/32,no-resolve
   - IP-CIDR,51.170.52.10/32,no-resolve
   - IP-CIDR,51.170.54.40/32,no-resolve
@@ -1672,15 +1670,12 @@ payload:
   - IP-CIDR,54.147.233.67/32,no-resolve
   - IP-CIDR,54.152.205.66/32,no-resolve
   - IP-CIDR,54.158.110.114/32,no-resolve
+  - IP-CIDR,54.158.38.25/32,no-resolve
+  - IP-CIDR,54.160.237.219/32,no-resolve
   - IP-CIDR,54.169.113.231/32,no-resolve
   - IP-CIDR,54.172.110.180/32,no-resolve
   - IP-CIDR,54.179.148.101/32,no-resolve
   - IP-CIDR,54.187.149.240/32,no-resolve
-  - IP-CIDR,54.192.55.54/32,no-resolve
-  - IP-CIDR,54.192.55.71/32,no-resolve
-  - IP-CIDR,54.192.55.73/32,no-resolve
-  - IP-CIDR,54.192.55.95/32,no-resolve
-  - IP-CIDR,54.198.149.34/32,no-resolve
   - IP-CIDR,54.208.115.250/32,no-resolve
   - IP-CIDR,54.215.31.113/32,no-resolve
   - IP-CIDR,54.224.16.96/32,no-resolve
@@ -1695,6 +1690,7 @@ payload:
   - IP-CIDR,54.77.124.213/32,no-resolve
   - IP-CIDR,54.79.3.18/32,no-resolve
   - IP-CIDR,54.84.240.235/32,no-resolve
+  - IP-CIDR,54.89.93.108/32,no-resolve
   - IP-CIDR,54.90.232.69/32,no-resolve
   - IP-CIDR,57.128.237.78/32,no-resolve
   - IP-CIDR,57.129.160.184/32,no-resolve
@@ -1730,6 +1726,7 @@ payload:
   - IP-CIDR,64.78.200.1/32,no-resolve
   - IP-CIDR,64.78.201.1/32,no-resolve
   - IP-CIDR,65.108.246.130/32,no-resolve
+  - IP-CIDR,65.108.54.17/32,no-resolve
   - IP-CIDR,65.109.235.35/32,no-resolve
   - IP-CIDR,65.20.73.163/32,no-resolve
   - IP-CIDR,65.20.80.92/32,no-resolve
@@ -1743,7 +1740,7 @@ payload:
   - IP-CIDR,66.187.4.39/32,no-resolve
   - IP-CIDR,66.187.7.140/32,no-resolve
   - IP-CIDR,66.55.159.186/32,no-resolve
-  - IP-CIDR,66.92.214.119/32,no-resolve
+  - IP-CIDR,66.63.177.126/32,no-resolve
   - IP-CIDR,67.207.70.129/32,no-resolve
   - IP-CIDR,67.219.103.157/32,no-resolve
   - IP-CIDR,68.105.28.11/32,no-resolve
@@ -1763,6 +1760,7 @@ payload:
   - IP-CIDR,72.56.29.79/32,no-resolve
   - IP-CIDR,72.60.71.79/32,no-resolve
   - IP-CIDR,73.193.49.6/32,no-resolve
+  - IP-CIDR,74.117.196.190/32,no-resolve
   - IP-CIDR,74.208.208.172/32,no-resolve
   - IP-CIDR,74.82.42.42/32,no-resolve
   - IP-CIDR,75.119.137.239/32,no-resolve
@@ -1791,6 +1789,7 @@ payload:
   - IP-CIDR,77.171.69.91/32,no-resolve
   - IP-CIDR,77.24.198.209/32,no-resolve
   - IP-CIDR,77.247.127.107/32,no-resolve
+  - IP-CIDR,77.37.76.178/32,no-resolve
   - IP-CIDR,77.68.29.63/32,no-resolve
   - IP-CIDR,77.68.50.239/32,no-resolve
   - IP-CIDR,77.68.88.220/32,no-resolve
@@ -1824,6 +1823,7 @@ payload:
   - IP-CIDR,79.110.53.51/32,no-resolve
   - IP-CIDR,79.116.58.144/32,no-resolve
   - IP-CIDR,79.124.7.43/32,no-resolve
+  - IP-CIDR,79.127.221.146/32,no-resolve
   - IP-CIDR,79.137.70.169/32,no-resolve
   - IP-CIDR,79.137.79.97/32,no-resolve
   - IP-CIDR,79.143.240.5/32,no-resolve
@@ -1910,8 +1910,8 @@ payload:
   - IP-CIDR,83.229.70.182/32,no-resolve
   - IP-CIDR,83.238.211.59/32,no-resolve
   - IP-CIDR,83.31.252.102/32,no-resolve
-  - IP-CIDR,83.33.146.73/32,no-resolve
-  - IP-CIDR,83.38.38.151/32,no-resolve
+  - IP-CIDR,83.32.204.56/32,no-resolve
+  - IP-CIDR,83.38.39.54/32,no-resolve
   - IP-CIDR,84.104.237.102/32,no-resolve
   - IP-CIDR,84.16.252.138/32,no-resolve
   - IP-CIDR,84.17.46.130/32,no-resolve
@@ -2045,13 +2045,14 @@ payload:
   - IP-CIDR,92.42.45.141/32,no-resolve
   - IP-CIDR,92.5.144.58/32,no-resolve
   - IP-CIDR,92.5.65.103/32,no-resolve
+  - IP-CIDR,92.6.217.202/32,no-resolve
   - IP-CIDR,92.63.169.45/32,no-resolve
   - IP-CIDR,93.119.4.77/32,no-resolve
   - IP-CIDR,93.120.11.250/32,no-resolve
   - IP-CIDR,93.123.84.165/32,no-resolve
   - IP-CIDR,93.183.106.222/32,no-resolve
   - IP-CIDR,93.190.126.69/32,no-resolve
-  - IP-CIDR,93.231.22.103/32,no-resolve
+  - IP-CIDR,93.231.25.76/32,no-resolve
   - IP-CIDR,93.4.84.37/32,no-resolve
   - IP-CIDR,93.58.27.73/32,no-resolve
   - IP-CIDR,93.66.239.145/32,no-resolve
@@ -2111,9 +2112,10 @@ payload:
   - IP-CIDR,96.45.119.24/32,no-resolve
   - IP-CIDR,96.9.228.27/32,no-resolve
   - IP-CIDR,98.16.145.90/32,no-resolve
-  - IP-CIDR,98.80.158.163/32,no-resolve
+  - IP-CIDR,98.84.83.231/32,no-resolve
   - IP-CIDR,98.85.113.193/32,no-resolve
   - IP-CIDR,98.86.138.93/32,no-resolve
+  - IP-CIDR,98.95.106.41/32,no-resolve
   - IP-CIDR,99.164.139.169/32,no-resolve
   - IP-CIDR,99.79.182.170/32,no-resolve
   - IP-CIDR,99.80.192.194/32,no-resolve
