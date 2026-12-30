@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3565
+# TOTAL: 3561
 
 payload:
   - '+.003153.xyz'
@@ -44,6 +44,7 @@ payload:
   - '+.3.local-dns.noridev.moe'
   - '+.315201.xyz'
   - '+.388024.vm.spacecore.network'
+  - '+.3dcosas.xyz'
   - '+.3dns.eu'
   - '+.3jjxxl.tech'
   - '+.45-33-113-218.ip.linodeusercontent.com'
@@ -1088,7 +1089,6 @@ payload:
   - '+.dns.echpochmak-club.ru'
   - '+.dns.edc-pws.com'
   - '+.dns.eddi.net'
-  - '+.dns.edgeburnmedia.com'
   - '+.dns.edgeworkssystems.ca'
   - '+.dns.edison42.dev'
   - '+.dns.efficientdocuments.com'
@@ -1214,7 +1214,6 @@ payload:
   - '+.dns.hostux.net'
   - '+.dns.hotta.page'
   - '+.dns.housedenolf.be'
-  - '+.dns.hshoe.cn'
   - '+.dns.huanmave.cc'
   - '+.dns.hub.com.de'
   - '+.dns.huizegunsing.nl'
@@ -1802,6 +1801,7 @@ payload:
   - '+.dns03.almir1904.eu'
   - '+.dns1-secure.wifire.it'
   - '+.dns1.13evl.com'
+  - '+.dns1.adblox.net'
   - '+.dns1.api110.com'
   - '+.dns1.blackrandcrf.ru'
   - '+.dns1.conne.net'
@@ -2116,7 +2116,6 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
-  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2471,7 +2470,6 @@ payload:
   - '+.ib.systems'
   - '+.ibksturm.synology.me'
   - '+.ibuki.cgnat.net'
-  - '+.iev01.dnscry.pt'
   - '+.iev02.dnscry.pt'
   - '+.igor.vpn.i81.ru'
   - '+.ihctw.synology.me'
@@ -2734,7 +2732,6 @@ payload:
   - '+.my.8484848.cn'
   - '+.myadg.ru'
   - '+.myagh.claptrap.me'
-  - '+.myatris.sbs'
   - '+.mycactus.duckdns.org'
   - '+.mycloud-dns.duckdns.org'
   - '+.mydevpn.eu'
@@ -2933,7 +2930,6 @@ payload:
   - '+.pds.cfornas.casa'
   - '+.pdx01.dnscry.pt'
   - '+.pebdbvi58gbc.absq.ch'
-  - '+.ped01.dnscry.pt'
   - '+.penetrator.shurakenas.ru'
   - '+.pepetio.xyz'
   - '+.per.adfilter.net'
