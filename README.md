@@ -2,13 +2,11 @@
   🚀 Custom_OpenClash_Rules
 </h1>
 
-<p align="center"><b>OpenClash setup guides, subscription conversion templates, YAML configurations, rule files, utility scripts, and overwrite modules</b></p>
+<p align="center"><b>Subscription conversion templates, YAML configurations, rule files, utility scripts, and overwrite modules for OpenClash</b></p>
 
 <p align="center">English · <a href="README-zh-CN.md">简体中文</a></p>
 
 <p align="center">
-  <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki">📖 Project Wiki</a>
-  &nbsp;•&nbsp;
   <a href="cfg/">🧩 Configuration Resources</a>
   &nbsp;•&nbsp;
   <a href="rule/">🗂️ Rule Files</a>
@@ -39,27 +37,9 @@
 
 **Custom_OpenClash_Rules** is a repository of configuration and extension resources for [OpenClash](https://github.com/vernesong/OpenClash).
 
-The project provides OpenClash setup documentation, subscription conversion templates, YAML configurations, rule files, remote overwrite modules, and supporting scripts. You can use each type of resource independently. For a complete setup, also apply the OpenClash LuCI settings documented in the project Wiki.
+Each directory’s README lists the available files, differences between editions, parameters, and compatibility limits.
 
-> [!TIP]
-> **OpenClash is the only plugin required**
->
-> Every configuration approach in this project works with OpenClash alone. There is no need to stack additional proxy or DNS plugins or use any other layered setup.
-
-> [!IMPORTANT]
-> **DNS leak prevention**
->
-> You can prevent local DNS leaks by applying the project's OpenClash settings and using any of the three subscription setup methods (subscription conversion, remote YAML overwrite, or manual YAML import) when both of the following conditions are met.
->
-> - Fake-IP, traffic interception, and DNS settings are active as documented in the Wiki.
-> - DNS queries from client devices and the related traffic pass through OpenClash.
->
-> Test for DNS leaks to verify the actual results. Applying the settings alone is insufficient. Client-side Private DNS or DoH, devices or traffic that OpenClash does not intercept, plugin or firmware behavior that differs from the documentation, and manual DNS overrides are outside the scope of this setup. Handle and test those cases separately.
-
-The root `README.md` is the project home page and resource index. It describes what each resource is for and where to find it. See the `README.md` displayed in the relevant directory for specific files, differences between versions, parameters, and instructions.
-
-> [!NOTE]
-> The project Wiki is currently available only in Chinese.
+These configurations require only OpenClash. DNS leak prevention depends on the active Fake-IP, traffic interception, and DNS settings. Client-side Private DNS, DoH, and traffic outside OpenClash’s control can affect the result.
 
 ---
 
@@ -95,79 +75,39 @@ The root `README.md` is the project home page and resource index. It describes w
 
 - The project was created in April 2024 as a nonprofit effort to conduct technical research and document practical experience.
 - The material summarizes the maintainer's personal experience for technical discussion. It is non-authoritative and does not establish a sole or recommended way to use OpenClash.
-- The project operates no YouTube channel and has published no tutorials or guidance videos on YouTube or any other video platform.
-- The maintainer independently prepared the documentation based on practical experience. Third-party projects, materials, and resources are credited where used or in the Acknowledgments below. If you encounter problems with tutorials, templates, or configuration files from other sources, do not report them in this project's Issues or Discussions.
-- The material uses straightforward language. This does not imply a commitment to teach, guide, or support any group of users.
+- The project does not operate a YouTube channel.
+- Third-party projects and resources are credited where used or in the Acknowledgments below. Please report issues with third-party templates and configurations to their maintainers.
 
 </details>
 
 ---
 
-## 🚀 Quick Start
+## 🗂️ Resource Index
 
-| Task | Where to start |
+| Resource | Directory |
 | --- | --- |
-| Set up OpenClash for the first time or learn how it works in depth | [Project Wiki](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki) |
-| Use subscription conversion templates, YAML configurations, or remote YAML overwrite modules | [`cfg/`](cfg/) |
-| Add or correct rules in an existing configuration | [`rule/`](rule/) |
-| Use standalone game rules | [`rule/game_rule/`](rule/game_rule/) |
-| Use single-purpose remote overwrite modules | [`overwrite/`](overwrite/) |
-| Install, update, or run checks for OpenClash | [`shell/`](shell/) |
-| Use Sub-Store extension scripts | [Sub-Store scripts](script/sub-store/) |
-| Troubleshoot common problems | [Troubleshooting](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4) |
+| Subscription conversion templates, YAML configurations, and remote YAML overwrite modules | [`cfg/`](cfg/) |
+| Supplementary routing rules | [`rule/`](rule/) |
+| Standalone game rules | [`rule/game_rule/`](rule/game_rule/) |
+| Single-purpose remote overwrite modules | [`overwrite/`](overwrite/) |
+| OpenClash installers, updates, and CPU architecture detection | [`shell/`](shell/) |
+| Sub-Store extension scripts | [`script/sub-store/`](script/sub-store/) |
 
 ---
 
 ## 🧭 Project Resources
 
-### 📚 Setup Guides and Documentation
-
-The project Wiki is a core resource in this repository. It documents a complete approach to setting up OpenWrt and OpenClash.
-
-It covers the following topics.
-
-- **The full OpenClash setup process, from preparation through verification**. Operating modes, traffic interception, rule matching, and policy selection.
-- **DNS policies and leak prevention**. Resolution paths for direct and proxied traffic, DNS hijacking, and DNS resolution that follows routing rules.
-- **Direct-access optimization**. Bypass rules for mainland China domains and IP addresses reduce unnecessary proxy handling.
-- **IPv6 setup and compatibility**. Preserve IPv6 connectivity while routing and intercepting traffic correctly.
-- **Troubleshooting and supplementary guides**. Common issues such as startup failures, network problems, and unexpected rule matches.
-
-The Wiki explains the reasoning behind the setup. The resource directories contain files you can use as is or adapt.
-
-See the [Project Wiki](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki).
-
----
-
 ### 🧩 Configuration Resources
-
-[`cfg/`](cfg/) provides ready-to-use resources that implement the configuration design described in the Wiki.
 
 | Resource | Location | Main purpose |
 | --- | --- | --- |
 | **Subscription conversion templates** | [`cfg/`](cfg/) | Generate a complete OpenClash configuration through online subscription conversion |
-| **YAML configuration files** | [`cfg/yaml/`](cfg/yaml/) | Download, edit, and import a configuration into OpenClash manually |
+| **YAML configuration files** | [`cfg/yaml/`](cfg/yaml/) | Standalone configurations for OpenClash |
 | **Remote YAML overwrite modules** | [`overwrite/yaml/`](overwrite/yaml/) | Automatically download the corresponding YAML file, insert the subscription, and switch the active configuration |
 
-> [!IMPORTANT]
-> The project provides three ways to use a complete configuration.
->
-> 1. **Convert a subscription**.
-> 2. **Use a remote YAML overwrite module**.
-> 3. **Download a YAML configuration, then edit and import it manually**.
->
-> All three methods follow the same configuration design. If you choose the same edition and make no custom changes, the roles of the policy groups, rule order, and traffic routing logic should be consistent. File structure and loading methods differ, and the subscription conversion backend and OpenClash version can affect the results.
+The Standard, Lite, Minimal GFW, and Full Routing editions each have a failover variant with the suffix `_Fallback`. The OpenClash `dev` branch lists its built-in templates in [`sub_ini.list`](https://github.com/vernesong/OpenClash/blob/dev/luci-app-openclash/root/usr/share/openclash/res/sub_ini.list). The YAML directory also includes configurations for self-hosted nodes.
 
-The OpenClash `dev` version currently includes all 8 subscription conversion templates from this project. These include the Standard, Lite, Minimal GFW, and Full Routing editions, plus a corresponding failover edition for each with a filename ending in `_Fallback`. If an older version does not list the desired template, enter its remote URL manually. See [`cfg/`](cfg/) for instructions and URLs.
-
-For the exact built-in template names, see [`sub_ini.list`](https://github.com/vernesong/OpenClash/blob/dev/luci-app-openclash/root/usr/share/openclash/res/sub_ini.list) on the OpenClash `dev` branch. If OpenClash changes its built-in list, the interface may differ from this README. You can still use the templates by entering their remote URLs manually.
-
-The project provides Standard, Lite, Minimal GFW, and Full Routing editions along with their corresponding failover editions. It also provides YAML for self-hosted proxy nodes. See the respective directories for the intended use of each edition, parameters, remote URLs, and detailed instructions.
-
-Browse the configuration resources.
-
-- Subscription conversion templates in [`cfg/`](cfg/)
-- YAML configuration files in [`cfg/yaml/`](cfg/yaml/)
-- Remote YAML overwrite modules in [`overwrite/yaml/`](overwrite/yaml/)
+All three resources for a given edition share the same policy group design and rule order. Routing can vary with the subscription converter, OpenClash version, and local settings.
 
 ---
 
@@ -185,7 +125,7 @@ Choose where to submit based on your needs.
 | Task | Where to go |
 | --- | --- |
 | Manually look up or submit a small number of domains for direct routing | Use the [public Rule-Bot instance](https://t.me/asailor_rulebot) |
-| Continuously collect domains from connections that ultimately match Mihomo's `MATCH` rule | Follow [Connect Rule-Bot Client to the public Rule-Bot instance](https://github.com/Aethersailor/Rule-Bot-Client/wiki/%E6%8E%A5%E5%85%A5%E5%85%AC%E5%85%B1-Rule-Bot) to configure the client. The client stores domains locally by default. Sending requires explicit opt-in |
+| Collect domains from connections that match Mihomo’s `MATCH` rule | [Rule-Bot Client](https://github.com/Aethersailor/Rule-Bot-Client) stores domains locally by default. Sending requires explicit opt-in |
 | Submit verified domains in bulk | Edit [`rule/Custom_Direct.list`](rule/Custom_Direct.list) and open a pull request |
 | Submit when Rule-Bot is unavailable to you or when you need to attach complete evidence | Use the [mainland China direct-routing domain issue form](https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/new?template=02_direct_domain_submission.yml) |
 | Report OpenClash startup failures, interface issues, or installation failures | Use the [official OpenClash issue chooser](https://github.com/vernesong/OpenClash/issues/new/choose) |
@@ -205,7 +145,7 @@ Browse [`rule/`](rule/).
 
 [`shell/`](shell/) provides scripts for installing and updating OpenClash and detecting CPU architecture. The scripts support OpenWrt and ImmortalWrt and work with both OPKG and APK package managers.
 
-The scripts may temporarily switch package feeds, reinstall the plugin over an existing installation, change UCI settings, or use the built-in OpenClash update process. Read the full instructions in the directory before running them.
+The scripts may temporarily switch package feeds, reinstall the plugin over an existing installation, change UCI settings, or use the built-in OpenClash update process.
 
 The [Sub-Store extension scripts](script/sub-store/) extend Sub-Store's subscription processing capabilities. These scripts are independent of OpenClash installation, and the project's configurations do not load them automatically.
 
@@ -264,9 +204,8 @@ When reposting, modifying, or distributing the material, do not imply that the p
 >
 > - The project was created in April 2024. The maintainer runs it on a nonprofit basis. This does not limit commercial use permitted by CC BY-SA 4.0.
 > - The material summarizes the maintainer's personal experience for technical discussion. It is non-authoritative and does not establish a sole or recommended way to use OpenClash.
-> - The project operates no YouTube channel and has published no tutorials or guidance videos on YouTube or any other video platform.
-> - The maintainer independently prepared the documentation based on practical experience. Third-party projects, materials, and resources are credited where used or in the Acknowledgments below. If you encounter problems with tutorials, templates, or configuration files from other sources, do not report them in this project's Issues or Discussions.
-> - The material uses straightforward language. This does not imply a commitment to teach, guide, or support any group of users.
+> - The project does not operate a YouTube channel.
+> - Third-party projects and resources are credited where used or in the Acknowledgments below. Please report issues with third-party templates and configurations to their maintainers.
 
 ---
 
@@ -286,7 +225,7 @@ The projects and resources below provide foundations, data, tools, or references
 
 | Project or resource | How this project uses it |
 | --- | --- |
-| [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | The OpenWrt plugin that this project's configurations, overwrite scripts, and documentation are written for |
+| [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | The OpenWrt plugin that this project's configurations and overwrite scripts are written for |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) | Rule formats, configuration capabilities, and tools for generating and validating MRS files |
 | [vernesong/mihomo](https://github.com/vernesong/mihomo) | LightGBM model resources used by installation scripts and third-party overwrite configurations |
 | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | The base template for this project's subscription conversion configurations |
@@ -327,7 +266,7 @@ The projects and resources below provide foundations, data, tools, or references
 | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | Data source for archived scripts that accelerated access to GitHub |
 | [TraderWukong/demo](https://github.com/TraderWukong/demo) | A reference retained from the project's early days |
 | [ddgksf2013/ddgksf2013](https://github.com/ddgksf2013/ddgksf2013) | A reference retained from the project's early days |
-| [immortalwrt/user-FAQ](https://github.com/immortalwrt/user-FAQ/) | A historical reference for the IPv6 documentation |
+| [immortalwrt/user-FAQ](https://github.com/immortalwrt/user-FAQ/) | A historical reference for IPv6 |
 
 </details>
 

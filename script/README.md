@@ -9,8 +9,5 @@
 | [`sub-store/`](sub-store/) | 维护中 | Sub-Store 节点名称规范化器和 IPv6 出站能力过滤器 |
 | [`archived/`](archived/) | 归档 | 已停止维护的历史脚本与广告规则拉取示例，仅供查阅 |
 
-## 使用提示
-
-- 请先阅读目标子目录的 README，确认运行环境、依赖和副作用。
-- 脚本不会替代本仓库的 OpenClash 配置教程；OpenClash 的部署与配置请以项目 Wiki 为准。
-- `archived/` 中的内容不保证仍然可用或完整，也不保证适配当前的 OpenWrt、dnsmasq、OpenClash 或上游规则格式，切勿直接用于生产环境。
+> [!WARNING]
+> `archived/` 中的内容不保证仍然可用或完整，也不保证适配当前的 OpenWrt、dnsmasq、OpenClash 或上游规则格式。

@@ -81,26 +81,7 @@ GitHub 仓库页面和 Raw 文件均可访问时，本轮记为成功，并保�
 
 发布任务通过 Wrangler `--secrets-file` 将后两项保存为 Worker Secret。密钥值不会写入仓库文件或构建日志。
 
-本地构建和部署预览不需要 Cloudflare 凭据：
-
-```powershell
-$revision = git rev-parse HEAD
-py -3 ..\..\.github\scripts\jsdelivr_purge.py build-worker-assets `
-  --revision $revision `
-  --output dist
-npm ci
-npm run dry-run
-```
-
-从 `workers/repository-mirror` 目录运行以上命令。`dist/` 不提交到 Git；每次部署前必须重新生成。正式流程只部署仍为最新 `main` 的完整快照，并在部署后确认线上快照的提交 SHA。
-
-部署后检查：
-
-```powershell
-curl.exe -fsS https://git.asailor.org/__mirror/status
-curl.exe -I https://git.asailor.org/Custom_OpenClash_Rules/main/
-curl.exe -I https://git.asailor.org/Custom_OpenClash_Rules/main/rule/Custom_Direct.list
-```
+本地构建和部署预览不需要 Cloudflare 凭据。`dist/` 不提交到 Git，每次部署前由发布器重新生成。正式流程只部署仍为最新 `main` 的完整快照，并在部署后确认线上快照的提交 SHA。
 
 状态接口只返回公开的仓库修订、探测结果、连续计数和跳转模式，不返回 Cloudflare Zone ID、API Token 或规则 ID。
 

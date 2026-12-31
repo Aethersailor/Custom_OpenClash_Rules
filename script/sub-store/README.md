@@ -11,9 +11,7 @@
 
 [`sub-store-node-name-normalizer.js`](sub-store-node-name-normalizer.js) 根据节点名称中的可靠地区证据生成统一名称。脚本不会查询节点 IP 或 GeoIP，也不会删除任何节点。默认情况下，名称中没有足够证据或证据相互冲突时，节点保持原名。
 
-### 导入与基本用法
-
-在 Sub-Store 中新建脚本操作，粘贴脚本内容，或从下列 GitHub Raw 地址导入：
+### GitHub Raw 地址
 
 ```text
 https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/script/sub-store/sub-store-node-name-normalizer.js#noCache
@@ -21,19 +19,17 @@ https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/scrip
 
 识别成功的普通节点输出简体中文地区名和序号。脚本保持全部节点及其原始顺序，默认保留未命中或存在同级文字冲突的节点原名。
 
-如果脚本操作中已经保存过旧版本，先在前端刷新脚本资源，或使用上方带 `#noCache` 的地址重新导入并保存。分享订阅地址上的 `noCache=true` 只影响订阅来源缓存，不能替换已经保存在脚本操作中的内容。
+分享订阅地址上的 `noCache=true` 只影响订阅来源缓存，不会替换已保存在脚本操作中的内容。
 
 ### 家宽节点
 
 脚本默认保留带地区代码和编号的家宽标记。例如，`🏠 JP-家宽-01` 输出为 `日本家宽 01`。家宽节点沿用上游编号，普通地区节点单独编号。若随后添加旗标，则显示为 `🇯🇵 日本家宽 01`。
 
-在上方脚本地址末尾追加 `&preserve_residential=false` 可关闭家宽标记。使用本地脚本时，在脚本参数中将 `preserve_residential` 设为 `false`。关闭后，家宽节点按普通地区节点统一编号。
+`preserve_residential=false` 时，脚本不保留家宽标记，家宽节点按普通地区节点统一编号。
 
 ### 优选域名
 
-设置 `preferred_domain=true` 可规范化无地区信息的优选域名。脚本默认关闭此选项。使用上方链接导入时，在地址末尾追加 `&preferred_domain=true`。使用本地脚本时，在脚本参数中将 `preferred_domain` 设为 `true`。
-
-开启后，`[GPT] [IPv6] 优选域名-15` 会显示为 `优选域名 15`。脚本沿用上游编号。若后续运行旗标操作，可在旗标操作之后用正则重命名删除这类节点的海盗旗。
+`preferred_domain` 默认为 `false`。值为 `true` 时，脚本会规范化无地区信息的优选域名，并沿用上游编号。例如，`[GPT] [IPv6] 优选域名-15` 会显示为 `优选域名 15`。
 
 ### 匹配规则
 
@@ -96,27 +92,23 @@ https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/scrip
 - HTTP-META 能为待测节点启动临时 Mihomo 实例。含 `dialer-proxy` 的节点无法安全转换，会被标记为不兼容并跳过测试。
 - 运行环境必须可访问所配置的 IPv6 测试地址和 IPv4 对照地址。
 
-### 导入与基本用法
-
-在 Sub-Store 中新建脚本操作，将脚本内容粘贴到操作中，或从下列 GitHub Raw 地址导入，然后将该操作应用到目标订阅：
+### GitHub Raw 地址
 
 ```text
 https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/script/sub-store/sub-store-ipv6-egress-filter.js
 ```
 
-默认行为是仅保留已确认具备 IPv6 出站能力的节点。首次使用时，建议先以 `filter=false&mark=true` 观察分类结果，再决定是否启用过滤。
-
-```text
-filter=false&mark=true
-```
+默认仅保留已确认具备 IPv6 出站能力的节点。
 
 ### 探测与缓存逻辑
 
-1. 将兼容的节点交给 HTTP-META 启动临时 Mihomo。
-2. 每个节点访问 `test_url`。返回状态码等于 `expected_status`（默认值为 `204`）时，将节点标记为 `supported`。
-3. IPv6 探测失败后，访问仅支持 IPv4 的 `control_url`。IPv4 对照成功时，将节点标记为 `unsupported`；对照也失败或时间预算耗尽时，将节点标记为 `unknown`。
-4. `supported` 默认缓存 12 小时，`unsupported` 默认缓存 1 小时，`unknown` 不缓存。
-5. 脚本停止前会请求 HTTP-META 回收临时 Mihomo；HTTP-META 还会根据自身的超时设置执行最终回收。
+HTTP-META 为兼容节点启动临时 Mihomo 实例。脚本按探测结果分类并缓存，结束前请求 HTTP-META 回收临时实例。HTTP-META 也会按自身超时设置回收实例。
+
+| 分类 | 判定条件 | 默认缓存时长 |
+| --- | --- | --- |
+| `supported` | `test_url` 返回 `expected_status`（默认 `204`） | 12 小时 |
+| `unsupported` | IPv6 探测失败，IPv4 对照地址 `control_url` 探测成功 | 1 小时 |
+| `unknown` | IPv4 对照也失败或时间预算耗尽 | 不缓存 |
 
 ### 参数
 
@@ -142,7 +134,7 @@ filter=false&mark=true
 | `test_url` / `expected_status` | `https://ipv6.google.com/generate_204` / `204` | 仅支持 IPv6 的出站测试地址与预期状态码。 |
 | `control_url` / `control_expected_status` | `https://api4.ipify.org?format=json` / `200` | 仅支持 IPv4 的对照地址与预期状态码；响应还必须包含合法的 IPv4 `ip` 字段。 |
 
-参数值会由 Sub-Store 作为脚本参数传入。自定义 URL 或标记含有保留字符时，请进行 URL 编码。
+参数值由 Sub-Store 传入。自定义 URL 或标记中的保留字符需要 URL 编码。
 
 ### 输出与限制
 

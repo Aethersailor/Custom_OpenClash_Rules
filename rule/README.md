@@ -35,7 +35,7 @@ MRS 当前只用于 `domain` 和 `ipcidr` Rule Provider。Classical 与端口规
 
 `Tailscale_STUN` 仅生成 [`Tailscale_STUN_IP.yaml`](Tailscale_STUN_IP.yaml) 和 [`Tailscale_STUN_IP.mrs`](Tailscale_STUN_IP.mrs)，`behavior` 为 `ipcidr`。IPv4 使用 `/32`，IPv6 使用 `/128`，不扩大为上级网段。上游 `STUNPort` 缺省或为 `0` 时按 `3478` 处理；禁用 STUN 或使用其他端口的节点不收录。只提取官方图中明确给出的 IP，不额外通过 DNS 扩充地址。此规则集不包含自建 DERP 或自定义 Peer Relay 地址。
 
-此规则集仅提供地址，不指定直连策略或协议、端口条件，也不会自动加入现有模板。使用方应将地址匹配与 `NETWORK,UDP`、`DST-PORT,3478` 组合；直接将整个地址集合设为直连会同时影响这些地址的其他端口。上游下载、解析或地址校验失败时保留原文件，内容未变化时不生成更新提交。
+此规则集仅提供地址，不指定直连策略或协议、端口条件，也不会自动加入现有模板。若未限定 `NETWORK,UDP` 和 `DST-PORT,3478`，整组直连也会影响这些地址的其他流量。上游下载、解析或地址校验失败时保留原文件，内容未变化时不生成更新提交。
 
 ## 其他文件
 
@@ -49,14 +49,6 @@ MRS 当前只用于 `domain` 和 `ipcidr` Rule Provider。Classical 与端口规
 
 独立游戏规则位于 [`game_rule/`](game_rule/)，并由同一个工作流生成对应的 YAML 与 MRS 派生文件。
 
-## 修改与验证
+## 维护范围
 
-修改自动生成规则族时，只编辑对应的 `.list` 来源文件，不要直接编辑同名 YAML 或 MRS 派生文件。生成与一致性检查由 `py/generate_rules.py` 和仓库工作流完成。
-
-使用规则前应确认：
-
-- Provider 的 `behavior`、`format` 与文件内容一致；
-- Provider 已下载并解析成功；
-- `rules` 中存在对应的 `RULE-SET` 引用；
-- 规则顺序和目标策略符合预期；
-- 实际连接能够命中目标规则。
+自动生成的规则以对应的 `.list` 文件为准。`py/generate_rules.py` 和仓库工作流负责生成及一致性检查，直接修改派生的 YAML 或 MRS 会被后续生成覆盖。
