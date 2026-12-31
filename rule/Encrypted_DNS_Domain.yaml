@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3561
+# TOTAL: 3563
 
 payload:
   - '+.003153.xyz'
@@ -1446,6 +1446,7 @@ payload:
   - '+.dns.nic.in'
   - '+.dns.niccoli.cc'
   - '+.dns.nick-slowinski.de'
+  - '+.dns.nicolas-dorriere.fr'
   - '+.dns.nicolas.vip'
   - '+.dns.nieto.app'
   - '+.dns.niffelen.com'
@@ -2116,6 +2117,7 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
+  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
