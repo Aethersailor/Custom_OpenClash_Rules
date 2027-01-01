@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1644
+# TOTAL: 1645
 
 payload:
   - '+.00333118.com'
@@ -611,6 +611,7 @@ payload:
   - '+.hexieark.com'
   - '+.hexiny.com'
   - '+.heysida.com'
+  - '+.heyyodj.com'
   - '+.hezuvip.com'
   - '+.hf-mirror.com'
   - '+.hfhs8x.info'
