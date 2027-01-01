@@ -1,7 +1,7 @@
 # Generated from rule/Encrypted_DNS.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Encrypted_DNS.list
-# TOTAL: 3563
+# TOTAL: 3561
 
 payload:
   - '+.003153.xyz'
@@ -1887,7 +1887,6 @@ payload:
   - '+.dns4.home-albrecht.com'
   - '+.dns4me.net'
   - '+.dns5.home-albrecht.com'
-  - '+.dns6.web.id'
   - '+.dns8.org'
   - '+.dns9.quad9.net'
   - '+.dns9999.duckdns.org'
@@ -2117,7 +2116,6 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
-  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
