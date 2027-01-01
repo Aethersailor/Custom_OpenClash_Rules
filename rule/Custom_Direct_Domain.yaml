@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1645
+# TOTAL: 1646
 
 payload:
   - '+.00333118.com'
@@ -229,6 +229,7 @@ payload:
   - '+.baoku.one'
   - '+.baominggongju.com'
   - '+.batchat.com'
+  - '+.bb1y.com'
   - '+.bdcb.cc'
   - '+.beautifulcarrot.com'
   - '+.belimked.com'
