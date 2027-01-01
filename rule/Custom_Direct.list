@@ -623,6 +623,8 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Rule-Bot Client / Date: 2027-01-02 04:03:09
+DOMAIN-SUFFIX,heyyodj.com
 # add by Telegram user: 静水 / Date: 2027-01-01 10:49:24
 DOMAIN-SUFFIX,ztmy.top
 # add by Rule-Bot Client / Date: 2027-01-01 06:34:57
